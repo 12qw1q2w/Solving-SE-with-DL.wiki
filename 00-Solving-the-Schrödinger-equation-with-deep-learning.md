@@ -1,5 +1,5 @@
 [Solving the Schrödinger equation with deep learning](https://becominghuman.ai/solving-schr%C3%B6dingers-equation-with-deep-learning-f9f6950a7c0e)
-![](https://wikidocs.net/images/page/22991/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC_%EC%96%91%EC%9E%90%EC%97%AD%ED%95%99%EB%B2%88%EC%97%AD_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/00-1.png)
 ![](https://wikidocs.net/images/page/22991/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC_%EC%96%91%EC%9E%90%EC%97%AD%ED%95%99%EB%B2%88%EC%97%AD_2.png)
 ![](https://wikidocs.net/images/page/22991/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC_%EC%96%91%EC%9E%90%EC%97%AD%ED%95%99%EB%B2%88%EC%97%AD_3.png)
 ![](https://wikidocs.net/images/page/22991/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC_%EC%96%91%EC%9E%90%EC%97%AD%ED%95%99%EB%B2%88%EC%97%AD_4.png)
