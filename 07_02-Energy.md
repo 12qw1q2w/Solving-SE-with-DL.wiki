@@ -2,7 +2,7 @@ Potential ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%
 
 ![](https://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20%5Cleft%3CE%5Cright%3E%3D%5Cint_0%5E1%5Cleft%5B-%5Cfrac12%5Cfrac%7Bd%5E2%5Cpsi%7D%7Bdx%5E2%7D%5Cpsi%28x%29&plus;V%28x%29%5Cpsi%28x%29%5E2%20%5Cright%20%5Ddx)
 
-아래는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20V%28x%29%3D0%2C%5C%3B%5Cpsi%28x%29%3D%5Csqrt2%5Csin%5Cpi%20x)일 때 이 값을 구하는 코드이다. 즉, 이것은 Infinite Square Well의 바닥상태 에너지를 구하는 코드이다. 이 코드를 이해하기 위해서는 [03 Numerical Analysis](https://wikidocs.net/23021)의 하위 페이지들을 참고해야 한다.
+아래는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20V%28x%29%3D0%2C%5C%3B%5Cpsi%28x%29%3D%5Csqrt2%5Csin%5Cpi%20x)일 때 이 값을 구하는 코드이다. 즉, 이것은 Infinite Square Well의 바닥상태 에너지를 구하는 코드이다. 이 코드를 이해하기 위해서는 [05 Numerical Analysis](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05-Numerical-Analysis)의 하위 페이지들을 참고해야 한다.
 
 ```
 import numpy as np
