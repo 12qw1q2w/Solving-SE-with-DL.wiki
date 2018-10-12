@@ -22,4 +22,4 @@ x = np.linspace(0, 1, N+1)
 plt.plot(x, random_fourier(x))
 plt.show()
 ```
-![](https://wikidocs.net/images/page/23000/Figure_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-1.png)
