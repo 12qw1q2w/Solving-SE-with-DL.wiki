@@ -1,9 +1,9 @@
 [ML lab 01 - TensorFlow의 설치및 기본적인 operations](https://www.youtube.com/watch?v=-57Ne86Ia8w&feature=youtu.be)
 
 * [Hello world](#hello-world)
-* [3+4 계산하기](#addition)
-* [텐서(Tensor)](#tensor)
-* [자료형(Data Type)](#data-type)
+* [Addition](#addition)
+* [텐서 (Tensor)](#tensor)
+* [자료형 (Data Type)](#data-type)
 
 # Hello world
 프로그래밍 언어를 처음 배울 때는 `Hello, world!`를 출력하는 프로그램을 첫번째로 만들어 보는 것이 암묵적인 룰이다. 아래는 TensorFlow를 이용해서 `Hello, TensorFlow!`를 출력하는 코드이다.
