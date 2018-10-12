@@ -12,7 +12,7 @@ Linear Regression도 이와 비슷한 과정을 거친다. Linear Regression은 
 
 아래 코드는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cmathrm%7Bcost%7D)를 최소화하는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20W), ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20b)를 찾는 프로그램을 TensorFlow로 구현한 것이다.
 
-```
+```python
 import tensorflow as tf
 
 # X and Y data
@@ -52,7 +52,7 @@ for step in range(2001):
 
 아래 부분에서는 `optimizer`를 정의하고 최소화하고 싶은 값을 지정해준다.
 
-```
+```python
 optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.01)
 train = optimizer.minimize(cost)
 ```
@@ -61,14 +61,14 @@ train = optimizer.minimize(cost)
 
 아래 부분은 `train`을 2000번 실행시키는 코드이다.
 
-```
+```python
 for step in range(2001):
     sess.run(train)
 ```
 
 아래 부분은 20번 실행될 때마다 `step`, `cost`, `W`, `b`의 값을 출력하는 코드이다.
 
-```
+```python
     if step % 20 == 0:
         print(step, sess.run(cost), sess.run(W), sess.run(b))
 ```
