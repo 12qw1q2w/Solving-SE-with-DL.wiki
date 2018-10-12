@@ -1,0 +1,2 @@
+For Windows 32 Bit: [gp524-win32-mingw_3.exe](https://sourceforge.net/projects/gnuplot/files/gnuplot/5.2.4/gp524-win32-mingw_3.exe/download)  
+For Windows 64 Bit: [gp524-win64-mingw_3.exe](https://sourceforge.net/projects/gnuplot/files/gnuplot/5.2.4/gp524-win64-mingw_3.exe/download)
