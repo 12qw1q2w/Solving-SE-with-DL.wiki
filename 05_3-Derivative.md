@@ -64,7 +64,7 @@ plt.plot(x, f1)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23023/01.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-3-1.png)
 
 ## 2nd Derivative
 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f)의 이계 도함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f%27%27)의 값은 근사적으로 아래 식과 같다.
@@ -92,7 +92,7 @@ plt.plot(x, f2)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23023/02.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-3-2.png)
 
 ## NumPy의 gradient 함수를 이용한 미분
 
@@ -148,7 +148,7 @@ plt.plot(x, y1)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23023/Figure_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-3-3.png)
 
 아래는 이계 도함수값으로 이루어진 배열을 생성하고 Matplotlib를 이용해서 그리는 코드이다.
 
@@ -165,7 +165,7 @@ plt.plot(x, y2)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23023/Figure_2.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-3-4.png)
 
 ## gradient 함수를 직접 정의하기
 
@@ -215,4 +215,4 @@ plt.plot(x, y1)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23023/Figure_3.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-3-5.png)
