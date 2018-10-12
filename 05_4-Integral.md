@@ -230,7 +230,7 @@ plt.show()
  -3.95672026e+00 -2.98128506e+00 -1.99408408e+00 -9.99013364e-01  
   0.00000000e+00]
 
-![](https://wikidocs.net/images/page/23050/Figure_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-4-1.png)
 
 아래는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Ccos%20x)에 위에서 정의한 `integrate` 함수를 두번 적용한 결과를 그래프로 그리는 코드이다.
 
@@ -255,4 +255,4 @@ plt.plot(x, y2)
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23050/Figure_2.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-4-2.png)
