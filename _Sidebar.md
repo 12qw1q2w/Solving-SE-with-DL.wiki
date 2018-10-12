@@ -1,6 +1,6 @@
-[Home](#home)  
-[00 Solving the Schrödinger equation with deep learning](#00-solving-the-Schr-dinger-equation-with-deep-learning)  
-01 Python  
+* [Home](#home)  
+* [00 Solving the Schrödinger equation with deep learning](#00-solving-the-Schr-dinger-equation-with-deep-learning)  
+* [01 Python](#01-python)  
 01_1 Install Python  
 01_2 IDLE 사용법  
 01_3 내장 함수  
