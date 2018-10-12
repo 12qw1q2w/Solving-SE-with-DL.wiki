@@ -11,7 +11,7 @@
 
 이 값은 함수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f)와 세 변수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20a%2C%5C%3Bb%2C%5C%3Bn)에 의해서 결정된다. 따라서 이것을 함수 `integral(f, a, b, n)`으로 정의하자. 이것은 `summation` 함수를 이용하여 아래와 같이 정의할 수 있다. ([05_2 Summation](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05_2-Summation) 참고)
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -26,7 +26,7 @@ def integral(f, a, b, n=10**6):
 
 예를 들어 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)를 계산하려면 아래와 같이 코드를 작성하여 실행하면 된다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -49,7 +49,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 이 공식을 사용해서 `integral` 함수를 아래와 같이 정의할 수 있다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -62,7 +62,7 @@ def integral(f, a, b, n=10**6):
 
 예를 들어 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)를 계산하려면 아래와 같이 코드를 작성하여 실행하면 된다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -87,7 +87,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 이 공식은 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20n)이 4의 배수일 때만 사용할 수 있다. 이 공식을 사용해서 `integral` 함수를 아래와 같이 정의할 수 있다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -105,7 +105,7 @@ def integral(f, a, b, n=1000):
 
 예를 들어 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)를 계산하려면 아래와 같이 코드를 작성하여 실행하면 된다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -127,7 +127,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 NumPy의 `trapz` 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 사다리꼴 공식으로 구한 근사값을 구할 수 있다.
 
-```
+```python
 import numpy as np
 
 x = np.linspace(0, 1, 10**6+1)
@@ -139,7 +139,7 @@ print(np.trapz(f(x), x))
 
 이를 이용해서 `integral` 함수를 정의할 수 있다.
 
-```
+```python
 import numpy as np
 
 def integral(f, a, b, n=10**6):
@@ -149,7 +149,7 @@ def integral(f, a, b, n=10**6):
 
 아래는 위 함수를 이용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 출력하는 코드이다.
 
-```
+```python
 import numpy as np
 
 def integral(f, a, b, n=10**6):
@@ -169,7 +169,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_%7Bx_0%7D%5E%7Bx_i%7Df%28x%29%5C%2Cdx)
 
-```
+```python
 import numpy as np
 
 def integrate(y, x):
@@ -182,7 +182,7 @@ def integrate(y, x):
 
 아래는 위에서 정의한 `integrate` 함수를 이용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Ccos%20x)의 부정적분으로 이루어진 배열을 출력하고 부정적분의 그래프를 그리는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -234,7 +234,7 @@ plt.show()
 
 아래는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Ccos%20x)에 위에서 정의한 `integrate` 함수를 두번 적용한 결과를 그래프로 그리는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
