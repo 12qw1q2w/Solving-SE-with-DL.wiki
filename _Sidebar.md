@@ -1,9 +1,9 @@
 Home
-00 Solving the Schrödinger equation with deep learning
-01 Python
-01_1 Install Python
-01_2 IDLE 사용법
-01_3 내장 함수
+00 Solving the Schrödinger equation with deep learning  
+01 Python  
+01_1 Install Python  
+01_2 IDLE 사용법  
+01_3 내장 함수  
 02 NumPy
 02_1 Install NumPy
 02_2 NumPy Tutorial
