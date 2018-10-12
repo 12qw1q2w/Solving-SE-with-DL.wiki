@@ -10,7 +10,7 @@
 
 이 값을 결정하는 것은 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f), 변수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20x), ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20h)이다. 따라서 이것을 함수 `derivative(f, x, h)`로 정의하자.
 
-```
+```python
 derivative = lambda f, x, h=1e-5: (f(x+h) - f(x-h)) / (2*h)
 ```
 
@@ -18,7 +18,7 @@ derivative = lambda f, x, h=1e-5: (f(x+h) - f(x-h)) / (2*h)
 
 예를 들어 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f%28x%29%3Dx%5E2)의 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20x%3D3)에서의 도함수값을 구하려면 아래와 같은 코드를 실행하면 된다.
 
-```
+```python
 derivative = lambda f, x, h=1e-5: (f(x+h) - f(x-h)) / (2*h)
 f = lambda x: x**2
 print(derivative(f, 3))
@@ -28,7 +28,7 @@ print(derivative(f, 3))
 
 구간 ![](http://latex.codecogs.com/png.latex?%5B0%2C1%5D)을 100등분하는 값들에서의 도함수값들로 이루어진 배열을 구하려면 아래와 같은 코드를 실행하면 된다.
 
-```
+```python
 import numpy as np
 
 derivative = lambda f, x, h=1e-5: (f(x+h) - f(x-h)) / (2*h)
@@ -50,7 +50,7 @@ print(f1)
 
 아래는 Matplotlib를 이용해서 함수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f%28x%29%3Dx%5E2)의 도함수의 그래프를 출력하는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -73,13 +73,13 @@ plt.show()
 
 이 값을 결정하는 것은 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f), 변수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20x), ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20h)이다. 따라서 이것을 함수 `derivative2(f, x, h)`로 정의하자.
 
-```
+```python
 derivative2 = lambda f, x, h=1e-4: (f(x+h) + f(x-h) - 2*f(x)) / (h**2)
 ```
 
 아래는 Matplotlib를 이용해서 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csin%20x)의 2계 도함수의 그래프를 출력하는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -98,7 +98,7 @@ plt.show()
 
 NumPy의 `gradient` 함수를 사용하여 도함수값으로 이루어진 배열 `y1`을 생성할 수 있다.
 
-```
+```python
 import numpy as np
 
 x = np.linspace(0, 2*np.pi, 101)
@@ -136,7 +136,7 @@ print(y1)
 
 아래는 이것을 Matplotlib를 이용해서 그리는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -152,7 +152,7 @@ plt.show()
 
 아래는 이계 도함수값으로 이루어진 배열을 생성하고 Matplotlib를 이용해서 그리는 코드이다.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -177,7 +177,7 @@ NumPy의 `gradient` 함수는 아래 식을 이용해서 정의된다.
 
 위 식을 이용해서 `derivative(y, x)`로 다시 정의하자.
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -193,7 +193,8 @@ def derivative(f, x):
 ```
 
 아래는 위에서 정의한 `derivative` 함수를 이용해서 도함수값으로 이루어진 배열을 생성하고 Matplotlib를 이용해서 그리는 코드이다.
-```
+
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
