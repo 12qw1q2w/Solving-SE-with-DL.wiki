@@ -134,7 +134,7 @@ print(y1)
   9.67945985e-01  9.81641059e-01  9.91462045e-01  9.97370183e-01  
   9.99342156e-01]
 
-아래는 이것을 Matplotlib를 이용해서 그리는 코드이다. ([03-1 Function 4. Matplotlib를 이용해서 그래프 그리기](https://wikidocs.net/23044#_4) 참고)
+아래는 이것을 Matplotlib를 이용해서 그리는 코드이다.
 
 ```
 import numpy as np
