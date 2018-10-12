@@ -1,4 +1,4 @@
-1) Python 3.6.6 (64-bit)를 설치한다. ([01-1 Install Python](https://wikidocs.net/22994) 참고) Python이 다른 버전이거나 64 bit용이 아닌 경우 TensorFlow가 설치되지 않을 수 있다.
+1) Python 3.6.6 (64-bit)를 설치한다. ([01_1 Install Python](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_1-Install-Python) 참고) Python이 다른 버전이거나 64 bit용이 아닌 경우 TensorFlow가 설치되지 않을 수 있다.
 
 2) 명령 프롬포트를 실행한다. 명령 프롬포트는 `윈도우`+`R`을 누르고 `cmd`를 입력 후 확인 버튼을 누르면 실행된다.
 
