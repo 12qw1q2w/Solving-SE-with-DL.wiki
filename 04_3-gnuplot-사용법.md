@@ -1,6 +1,6 @@
 **(※ 이 페이지의 내용은 필수적인 내용은 아님.)**
 
-1) [02-2 간단한 데이터 파일 작성](https://wikidocs.net/23001)을 참고하여 `C:\script` 폴더에 `sample.txt`라는 이름의 데이터 파일을 만든다.
+1) [04_2 간단한 데이터 파일 작성](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04_2-%EA%B0%84%EB%8B%A8%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8C%8C%EC%9D%BC-%EC%9E%91%EC%84%B1)을 참고하여 `C:\script` 폴더에 `sample.txt`라는 이름의 데이터 파일을 만든다.
 
 2) 명령 프롬포트를 실행한다. 명령 프롬포트는 `윈도우`+`R`을 누르고 `cmd`을 입력한 다음 확인을 눌러서 실행할 수 있다.
 
