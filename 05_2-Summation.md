@@ -4,7 +4,7 @@
 
 이 값을 결정하는 것은 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20f)와 정수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20n_0), ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20N)이다. 따라서 이 식을 `summation(f, n0, N)`으로 정의하자. NumPy의 `arange`와 `sum`을 이용해서 `summation`을 아래와 같이 정의할 수 있다. (NumPy의 `arange`와 `sum` 함수에 관해서는 [02_3 NumPy Functions](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_3-NumPy-Functions) 참고)
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
@@ -12,7 +12,7 @@ summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
 
 예를 들어 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csum_%7Bn%3D1%7D%5E%7B10%7Dn)을 계산하고 출력하려면 아래의 코드를 작성하고 실행하면 된다.
 
-```
+```python
 import numpy as np
 
 summation = lambda f, n0, N: np.sum(f(np.arange(n0, N+1)))
