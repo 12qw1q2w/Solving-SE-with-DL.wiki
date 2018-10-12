@@ -63,7 +63,7 @@ print(np.pi**2/2)
 
 training을 1000번 하고 나면 아래와 같이 이미 알고 있는 파동함수(파란색)와 프로그램으로 구한 파동함수(주황색)의 그래프가 출력된다.
 
-![](https://wikidocs.net/images/page/23134/Figure_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-3.png)
 
 전체적인 모양은 비슷하지만 정확히 일치하지 않는다. 그리고 계산결과(첫번째 줄)와 이미 알고 있는 값(두번째 줄)이 출력되면서 프로그램이 종료된다.
 
