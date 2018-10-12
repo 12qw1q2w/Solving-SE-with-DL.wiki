@@ -1,0 +1,21 @@
+1) Python 3.6.6 (64-bit)를 설치한다. ([01-1 Install Python](https://wikidocs.net/22994) 참고) Python이 다른 버전이거나 64 bit용이 아닌 경우 TensorFlow가 설치되지 않을 수 있다.
+
+2) 명령 프롬포트를 실행한다. 명령 프롬포트는 `윈도우`+`R`을 누르고 `cmd`를 입력 후 확인 버튼을 누르면 실행된다.
+
+![](https://wikidocs.net/images/page/23076/01.png)
+
+3) `python -m pip install --upgrade pip`를 입력하고 `Enter`키를 누르면 `pip`가 최신 버전으로 업그레이드된다.
+
+4) 명령 프롬포트에 `pip install --upgrade tensorflow`라고 입력하고 `Enter`키를 누르면 설치가 진행된다.
+
+![](https://wikidocs.net/images/page/23076/02.png)
+
+![](https://wikidocs.net/images/page/23076/03.png)
+
+5) Python 3.6 (64-bit)을 실행한 후 `import tensorflow as tf`를 입력하고 `Enter`키를 누른 후 잠시 기다린다.
+
+![](https://wikidocs.net/images/page/23076/04.png)
+
+6) `tf.__version__`을 입력하고 `Enter`키를 눌렀을 때 아래와 같이 TensorFlow의 버전이 출력되면 TensorFlow가 정상적으로 설치된 것이다.
+
+![](https://wikidocs.net/images/page/23076/05.png)
