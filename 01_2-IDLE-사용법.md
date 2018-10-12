@@ -1,0 +1,1 @@
+[파이썬과 에디터 - 점프 투 파이썬](https://wikidocs.net/17684#idle)
