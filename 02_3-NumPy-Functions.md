@@ -6,8 +6,8 @@
 * [average](#average)
 * [linspace](#linspace)
 * [arange](#arange)
-* [random.random](#random.random)
-* [random.randint](#random.randint)
+* [random](#random)
+* [randint](#randint)
 * [diff](#diff)
 * [gradient](#gradient)
 * [trapz](#trapz)
@@ -96,7 +96,7 @@ array([5, 6, 7, 8, 9])
 array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
 ```
 
-## random.random
+## random
 
 `random.random()`은 0과 1 사이의 임의의 수를 리턴한다.
 
@@ -125,7 +125,7 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
        [0.42942797, 0.12555459, 0.68298284, 0.33005533]])
 ```
 
-## random.randint
+## randint
 
 `random.randint(a, b)`는 `a` 이상 `b-1` 이하의 임의의 정수를 리턴한다.
 
