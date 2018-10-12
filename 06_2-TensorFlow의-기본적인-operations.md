@@ -8,7 +8,7 @@
 # Hello world
 프로그래밍 언어를 처음 배울 때는 `Hello, world!`를 출력하는 프로그램을 첫번째로 만들어 보는 것이 암묵적인 룰이다. 아래는 TensorFlow를 이용해서 `Hello, TensorFlow!`를 출력하는 코드이다.
 
-```
+```python
 import tensorflow as tf
 
 hello = tf.constant("Hello, TensorFlow!")
@@ -21,7 +21,7 @@ print(sess.run(hello))
 # Addition
 아래는 3+4를 계산하고 그 결과를 출력하는 코드이다.
 
-```
+```python
 import tensorflow as tf
 
 node1 = tf.constant(3)
@@ -37,7 +37,7 @@ print(sess.run(node3))
 
 위 코드에서는 더해지는 두 값을 `constant` 함수로 지정했다. 아래 코드에서는 두 값을 미리 지정하지 않고 `placeholder` 함수를 이용해서 `sess.run`의 `feed_dict` 인수로 지정한다.
 
-```
+```python
 import tensorflow as tf
 
 node1 = tf.placeholder(tf.int32)
