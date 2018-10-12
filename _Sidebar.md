@@ -1,4 +1,4 @@
-Home
+[Home](#home)  
 00 Solving the Schrödinger equation with deep learning  
 01 Python  
 01_1 Install Python  
