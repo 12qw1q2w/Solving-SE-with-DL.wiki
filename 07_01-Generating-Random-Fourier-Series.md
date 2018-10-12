@@ -1,5 +1,6 @@
 아래는 푸리에 급수를 임의로 생성하고 그래프를 그리는 프로그램이다. 도중에 중단하려면 Shell에서 `Ctrl`+`C`를 누르면 된다.
 
+[01_random_fourier.py](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/master/01_random_fourier.py)  
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
