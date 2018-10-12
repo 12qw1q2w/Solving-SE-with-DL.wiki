@@ -1,4 +1,4 @@
-아래는 푸리에 급수 하나를 임의로 생성하고 그래프를 그리는 프로그램이다.
+아래는 푸리에 급수를 임의로 생성하고 그래프를 그리는 프로그램이다. 도중에 중단하려면 Shell에서 `Ctrl`+`C`를 누르면 된다.
 
 ```
 import numpy as np
@@ -19,7 +19,9 @@ def random_fourier(x, nmax=np.random.randint(0, 32)):
     return f(x)
 
 x = np.linspace(0, 1, N+1)
-plt.plot(x, random_fourier(x))
-plt.show()
+
+while True:
+    plt.plot(x, random_fourier(x))
+    plt.show()
 ```
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-1.png)
