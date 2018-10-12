@@ -4,6 +4,7 @@ Potential ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%
 
 아래는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20V%28x%29%3D0%2C%5C%3B%5Cpsi%28x%29%3D%5Csqrt2%5Csin%5Cpi%20x)일 때 이 값을 구하는 코드이다. 즉, 이것은 Infinite Square Well의 바닥상태 에너지를 구하는 코드이다. 이 코드를 이해하기 위해서는 [05 Numerical Analysis](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05-Numerical-Analysis)의 하위 페이지들을 참고해야 한다.
 
+[02_energy.py](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/master/02_energy.py)  
 ```python
 import numpy as np
 
