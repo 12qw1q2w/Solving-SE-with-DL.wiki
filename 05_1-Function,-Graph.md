@@ -102,7 +102,7 @@ plt.plot(x, np.sin(x))
 plt.show()
 ```
 
-![](https://wikidocs.net/images/page/23044/Figure_1.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-1-1.png)
 
 ## gnuplot을 이용해서 그래프 그리기
 
@@ -164,4 +164,4 @@ writeFunction("square.txt", f, -2, 2)
 위 프로그램을 저장하고 실행시키면 같은 폴더에 `"square.txt"` 라는 이름의 텍스트 파일이 생성되었을 것이다.  
 이것을 `gnuplot`으로 그리면 아래와 같은 그래프를 얻을 수 있다. ([02-3 gnuplot 사용법](https://wikidocs.net/23002) 참고)
 
-![](https://wikidocs.net/images/page/23044/01.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/05-1-2.png)
