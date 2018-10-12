@@ -6,33 +6,33 @@
 ## 함수 정의하기
 예를 들어 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20f%28x%29%3D2x&plus;1)은 아래와 같이 정의할 수 있다.
 
-```
+```python
 def f(x):
     return 2*x + 1
 ```
 
 `def`와 `return`만으로 이루어진 함수는 아래와 같이 `lambda`를 사용해서 한 줄로 정의할 수 있다.
 
-```
+```python
 f = lambda x: 2*x + 1
 ```
 
 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20f%28x%2C%5C%3By%2C%5C%3Bz%29%3Dx&plus;y&plus;z)와 같은 다변수 함수도 정의할 수 있다.
 
-```
+```python
 def f(x, y, z):
     return x + y + z
 ```
 
 또는
 
-```
+```python
 f = lambda x, y, z: x + y + z
 ```
 
 `numpy` 모듈을 불러들이면 삼각함수, 지수함수 등의 특수함수를 사용할 수 있다.
 
-```
+```python
 import numpy as np
 
 f1 = lambda x: np.sin(x) + np.cos(x)
@@ -47,7 +47,7 @@ f2 = lambda x: np.tan(x) + np.exp(x)
 
 예를 들어 구간 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5B0%2C%5C%3B1%5D)를 100등분해서 얻은 숫자들을 원소로 갖는 배열을 아래와 같이 구할 수 있다.
 
-```
+```python
 import numpy as np
     
 x = np.linspace(0, 1, 101)
@@ -65,7 +65,7 @@ print(x)
 
 아래와 같이 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f%28x_i%29)들로 이루어진 배열을 만들 수 있다. 아래에서는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f%28x%29%3Dx%5E2)이라고 하였다.
 
-```
+```python
 import numpy as np
 
 x = np.linspace(0, 1, 101)
@@ -93,7 +93,7 @@ print(f(x))
  
  아래는 위의 방법으로 얻은 배열을 Matplotlib를 이용해서 그래프를 출력하는 코드이다. 여기서는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csin%20x)를 구간 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5B0%2C%5C%3B2%5Cpi%5D)에서 그릴 것이다.
  
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -136,7 +136,7 @@ gnuplot을 이용해서 그래프로 그리기 위해서는 데이터 파일을 
 
 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cnormal%20f)를 구간 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cnormal%20[a,\;b])에서 등간격으로 양 끝점을 포함한 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20N)개의 데이터 파일을 작성하려면 아래의 함수를 사용하면 된다.
 
-```
+```python
 import numpy as np
 
 def writeFunction(file_name, f, a, b, N=100):
@@ -148,7 +148,7 @@ def writeFunction(file_name, f, a, b, N=100):
 
 예를 들어 `square.txt`라는 파일에 함수 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20f%28x%29%3Dx%5E2)를 구간 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20[-2,\;2])에서 등간격으로 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Csmall%20N%3D100)개의 데이터를 작성하고 싶다면 아래와 같은 프로그램을 작성하면 된다.
 
-```
+```python
 import numpy as np
 
 def writeFunction(file_name, f, a, b, N=100):
