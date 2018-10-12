@@ -1,6 +1,7 @@
 아래는 TensorFlow를 이용해서 Infinite Square Well의 바닥상태 에너지를 구하고 상태함수를 그리는 코드이다.  
 ※ 프로그램을 도중에 멈추고 싶으면 Shell에서 `Ctrl`+`C`를 누르면 된다.
 
+[03_ground_state.py](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/master/03_ground_state.py)  
 ```python
 import tensorflow as tf
 import numpy as np
