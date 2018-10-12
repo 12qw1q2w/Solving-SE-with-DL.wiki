@@ -9,7 +9,7 @@
 
 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_a%5Ebf%28x%29%5C%2Cdx%5Ccong%5Csum_%7Bi%3D1%7D%5Enf%28x_i%29%5C%2Cdx%5Cqquad%5Cleft%28dx%3D%5Cfrac%7Bb-a%7D%7Bn%7D%2C%5Cquad%20x_i%3Da&plus;i%5C%2Cdx%20%5Cright%20%29)
 
-이 값은 함수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f)와 세 변수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20a%2C%5C%3Bb%2C%5C%3Bn)에 의해서 결정된다. 따라서 이것을 함수 `integral(f, a, b, n)`으로 정의하자. 이것은 `summation` 함수를 이용하여 아래와 같이 정의할 수 있다. ([03-2 Summation](https://wikidocs.net/23045) 참고)
+이 값은 함수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20f)와 세 변수 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20a%2C%5C%3Bb%2C%5C%3Bn)에 의해서 결정된다. 따라서 이것을 함수 `integral(f, a, b, n)`으로 정의하자. 이것은 `summation` 함수를 이용하여 아래와 같이 정의할 수 있다. ([05_2 Summation](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05_2-Summation) 참고)
 
 ```
 import numpy as np
