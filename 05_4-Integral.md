@@ -43,7 +43,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 ## Trapezoidal Formula
 
-아래의 **사다리꼴 공식(Trapezoidal Formula)**을 사용하면 직사각형 공식보다 더 정확한 값을 얻을 수 있다.
+아래의 사다리꼴 공식(Trapezoidal Formula)을 사용하면 직사각형 공식보다 더 정확한 값을 얻을 수 있다.
 
 ![](http://latex.codecogs.com/png.latex?%5Cint_a%5Ebf%28x%29dx%5Ccong%5Cleft%5B%5Cfrac%7Bf%28a%29&plus;f%28b%29%7D%7B2%7D&plus;%5Csum_%7Bi%3D1%7D%5E%7Bn-1%7Df%28x_i%29%20%5Cright%20%5Ddx%20%5Cqquad%20%5Cleft%28dx%3D%5Cfrac%7Bb-a%7D%7Bn%7D%2C%5Cquad%20x_i%3Da&plus;i%5C%2Cdx%20%5Cright%20%29)
 
@@ -81,7 +81,7 @@ print(integral(lambda x: x**2, 0, 1))
 
 **(※ 이 내용은 필수적인 내용은 아님.)**
 
-아래의 **Boole 공식(Boole Formula)**을 사용하면 더 작은 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20n)값으로 정확한 값을 얻을 수 있다.
+아래의 Boole 공식(Boole Formula)을 사용하면 더 작은 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20n)값으로 정확한 값을 얻을 수 있다.
 
 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5C%5C%5Cint_a%5Ebf%28x%29%5C%2Cdx%5Ccong%5Cleft%5B%2028f%28a%29%20-28f%28b%29%20&plus;128%5Csum_%7Bi%3D1%7D%5E%7Bn/2%7Df%28x_%7B2i-1%7D%29%20&plus;48%5Csum_%7Bi%3D1%7D%5E%7Bn/4%7Df%28x_%7B4i-2%7D%29%20&plus;56%5Csum_%7Bi%3D1%7D%5E%7Bn/4%7Df%28x_%7B4i%7D%29%20%5Cright%20%5D%5Cfrac%7Bdx%7D%7B90%7D%20%5C%5C%5Cleft%28dx%3D%5Cfrac%7Bb-a%7D%7Bn%7D%2C%5Cquad%20x_i%3Da&plus;i%5C%2Cdx%5Cright%29)
 
