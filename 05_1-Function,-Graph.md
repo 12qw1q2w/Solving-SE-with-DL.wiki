@@ -43,7 +43,7 @@ f2 = lambda x: np.tan(x) + np.exp(x)
 
 함수의 그래프를 그리거나 수치계산을 할 때 함수를 변수값으로 이루어진 배열과 함수값으로 이루어진 배열로 바꿔야 할 때가 있다. 여기서는 NumPy 라이브러리를 사용한다.
 
-우선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20dx%3D%5Cfrac%7Bb-a%7D%7Bn%7D%2C%5Cquad%20x_i%3Da&plus;i%5C%2Cdx)가 되도록 하는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20x_i)들로 이루어진 배열을 생성해야 한다. 이것은 `numpy`의 `linspace` 함수를 이용하면 된다. (`linspace` 함수에 관해서는 [02_3 NumPy Functions](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_3-NumPy-Functions) 참고)
+우선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20dx%3D%5Cfrac%7Bb-a%7D%7Bn%7D%2C%5Cquad%20x_i%3Da&plus;i%5C%2Cdx)가 되도록 하는 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20x_i)들로 이루어진 배열을 생성해야 한다. 이것은 `numpy`의 `linspace` 함수를 이용하면 된다. (`linspace` 함수에 관해서는 [02_3 NumPy Functions](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/02_3-NumPy-Functions#linspace) 참고)
 
 예를 들어 구간 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5B0%2C%5C%3B1%5D)를 100등분해서 얻은 숫자들을 원소로 갖는 배열을 아래와 같이 구할 수 있다.
 
