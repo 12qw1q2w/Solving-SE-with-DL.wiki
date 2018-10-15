@@ -6,18 +6,18 @@
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/06-1-1.png)
 
-3) `python -m pip install --upgrade pip`를 입력하고 `Enter`키를 누르면 `pip`가 최신 버전으로 업그레이드된다.
+1. `python -m pip install --upgrade pip`를 입력하고 `Enter`키를 누르면 `pip`가 최신 버전으로 업그레이드된다.
 
-4) 명령 프롬포트에 `pip install --upgrade tensorflow`라고 입력하고 `Enter`키를 누르면 설치가 진행된다.
+1. 명령 프롬포트에 `pip install --upgrade tensorflow`라고 입력하고 `Enter`키를 누르면 설치가 진행된다.
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/06-1-2.png)
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/06-1-3.png)
 
-5) Python 3.6 (64-bit)을 실행한 후 `import tensorflow as tf`를 입력하고 `Enter`키를 누른 후 잠시 기다린다.
+1. Python 3.6 (64-bit)을 실행한 후 `import tensorflow as tf`를 입력하고 `Enter`키를 누른 후 잠시 기다린다.
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/06-1-4.png)
 
-6) `tf.__version__`을 입력하고 `Enter`키를 눌렀을 때 아래와 같이 TensorFlow의 버전이 출력되면 TensorFlow가 정상적으로 설치된 것이다.
+1. `tf.__version__`을 입력하고 `Enter`키를 눌렀을 때 아래와 같이 TensorFlow의 버전이 출력되면 TensorFlow가 정상적으로 설치된 것이다.
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/06-1-5.png)
