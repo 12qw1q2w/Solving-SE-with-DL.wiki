@@ -145,7 +145,7 @@ print(quad(lambda x: x**2, 0, 1)[0])
 
 ## NumPy의 trapz 함수를 이용한 적분
 
-NumPy의 `trapz` 함수는 sample을 입력받아 사다리꼴 공식으로 구한 적분값을 구하는 함수이다. 아래는 이 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 구하는 코드이다.
+NumPy의 `trapz(y, x)`는 함수값 sample로 이루어진 array `y`와 변수값 sample로 이루어진 array `x`를 입력받아 사다리꼴 공식으로 구한 적분값을 리턴하는 함수이다. 아래는 이 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 구하는 코드이다.
 
 ```python
 import numpy as np
