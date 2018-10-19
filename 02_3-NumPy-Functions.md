@@ -135,7 +135,7 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 16
 ```
 
-`random.randint(a)`는 `random.randint(0, a)`와 같다. 즉 '0` 이상 `a-1` 이하의 임의의 정수를 리턴한다.
+`random.randint(a)`는 `random.randint(0, a)`와 같다. 즉 `0` 이상 `a-1` 이하의 임의의 정수를 리턴한다.
 
 ```python
 >>> import numpy as np
