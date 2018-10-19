@@ -1,8 +1,8 @@
 * [직사각형 공식 (Rectangular Formula)](#rectangular-formula)
 * [사다리꼴 공식 (Trapezoidal Formula)](#trapezoidal-formula)
 * [Boole 공식 (Boole Formula)](#boole-formula)
-* [NumPy의 trapz 함수를 이용한 적분](#numpy의-trapz-함수를-이용한-적분)
 * [SciPy의 quad 함수를 이용한 적분](#scipy의-quad-함수를-이용한-적분)
+* [NumPy의 trapz 함수를 이용한 적분](#numpy의-trapz-함수를-이용한-적분)
 * [SciPy의 romb 함수를 이용한 적분](#scipy의-romb-함수를-이용한-적분)
 * [부정적분](#부정적분)
 
@@ -123,19 +123,6 @@ print(integral(lambda x: x**2, 0, 1))
 
 > 0.3333333333333333
 
-## NumPy의 trapz 함수를 이용한 적분
-
-NumPy의 `trapz` 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 사다리꼴 공식으로 구한 근사값을 구할 수 있다.
-
-```python
-import numpy as np
-
-x = np.linspace(0, 1, 10**6+1)
-print(np.trapz(x**2, x))
-```
-
-> 0.3333333333335
-
 ## SciPy의 quad 함수를 이용한 적분
 
 `scipy.integrate.quad(f, a, b)`는 ![](http://latex.codecogs.com/png.latex?%5Cint_a%5Ebf%28x%29%5C%2Cdx)의 값과 오차로 이루어진 tuple을 출력한다.
@@ -155,6 +142,19 @@ print(quad(lambda x: x**2, 0, 1)[0])
 ```
 
 > 0.33333333333333337
+
+## NumPy의 trapz 함수를 이용한 적분
+
+NumPy의 `trapz` 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 사다리꼴 공식으로 구한 근사값을 구할 수 있다.
+
+```python
+import numpy as np
+
+x = np.linspace(0, 1, 10**6+1)
+print(np.trapz(x**2, x))
+```
+
+> 0.3333333333335
 
 ## SciPy의 romb 함수를 이용한 적분
 
