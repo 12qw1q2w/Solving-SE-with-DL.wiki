@@ -5,7 +5,7 @@
 * [prod](#prod)
 * [average](#average)
 * [linspace](#linspace)
-* [arange](#arange)
+* [mean](#mean)
 * [random](#random)
 * [randint](#randint)
 * [diff](#diff)
@@ -48,13 +48,13 @@ array([1, 4, 9], dtype=int32)
 24
 ```
 
-## average
-`average` 함수는 array를 인수로 받아서 원소들의 평균값을 리턴한다.
+## mean
+`mean` 함수는 array를 인수로 받아서 원소들의 평균값을 리턴한다.
 
 ```python
 >>> import numpy as np
 >>> a = np.array([1, 2, 3, 4])
->>> np.average(a)
+>>> np.mean(a)
 2.5
 ```
 
