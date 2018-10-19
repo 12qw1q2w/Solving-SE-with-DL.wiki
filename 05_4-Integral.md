@@ -158,7 +158,7 @@ print(np.trapz(x**2, x))
 
 ## SciPy의 romb 함수를 이용한 적분
 
-`scipy.integrate.romb(y, dx)`에서 `y`는 함수값으로 이루어진 array, `dx`는 간격이다. 아래는 이 함수를 사용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 출력하는 코드이다.
+`scipy.integrate.romb(y, dx)`는 함수값 sample로 이루어진 array `y`와 변수값 sample의 간격 `dx`를 입력받아 Romberg's Method로 구한 적분값을 리턴하는 함수이다. 아래는 이 함수를 사용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 출력하는 코드이다.
 
 ```python
 import numpy as np
