@@ -130,32 +130,7 @@ NumPy의 `trapz` 함수를 사용하여 ![](http://latex.codecogs.com/png.latex?
 import numpy as np
 
 x = np.linspace(0, 1, 10**6+1)
-f = lambda x: x**2
-print(np.trapz(f(x), x))
-```
-
-> 0.3333333333335
-
-이를 이용해서 `integral` 함수를 정의할 수 있다.
-
-```python
-import numpy as np
-
-def integral(f, a, b, n=10**6):
-    x = np.linspace(a, b, n+1)
-    return np.trapz(f(x), x)
-```
-
-아래는 위 함수를 이용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 출력하는 코드이다.
-
-```python
-import numpy as np
-
-def integral(f, a, b, n=10**6):
-    x = np.linspace(a, b, n+1)
-    return np.trapz(f(x), x)
-
-print(integral(lambda x: x**2, 0, 1))
+print(np.trapz(x**2, x))
 ```
 
 > 0.3333333333335
@@ -170,14 +145,37 @@ from scipy.integrate import romb
 
 k = 7
 n = 2**k
-
 x = np.linspace(0, 1, n+1)
 print(romb(x**2, 1/n))
 ```
 
 > 0.3333333333333333
 
-위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다.
+위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다. 이 함수를 이용해서 `integral` 함수를 아래와 같이 정의할 수 있다.
+
+```python
+import numpy as np
+from scipy.integrate import romb
+
+def integral(f, a, b, k=7):
+    n = 2**k
+    x = np.linspace(a, b, n+1)
+    return romb(f(x), (b - a) / n)
+```
+
+아래는 이 함수를 이용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 구하는 코드이다.
+
+```python
+import numpy as np
+from scipy.integrate import romb
+
+def integral(f, a, b, k=7):
+    n = 2**k
+    x = np.linspace(a, b, n+1)
+    return romb(f(x), (b - a) / n)
+
+print(integral(lambda x: x**2, 0, 1))
+```
 
 ## 부정적분
 
