@@ -1,4 +1,4 @@
-*[Solving the Schrödinger equation with deep learning](https://becominghuman.ai/solving-schr%C3%B6dingers-equation-with-deep-learning-f9f6950a7c0e)  
+* [Solving the Schrödinger equation with deep learning](https://becominghuman.ai/solving-schr%C3%B6dingers-equation-with-deep-learning-f9f6950a7c0e)
 * [GitHub](https://github.com/sksteinke/schroedinger-deeplearning)
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/00-1.png)
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/00-2.png)
