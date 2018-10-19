@@ -7,6 +7,7 @@
 * [linspace](#linspace)
 * [arange](#arange)
 * [rand](#rand)
+* [ranf](#ranf)
 * [randint](#randint)
 * [diff](#diff)
 * [gradient](#gradient)
