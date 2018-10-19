@@ -8,7 +8,7 @@
   * [02_1 Install NumPy](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_1-Install-NumPy)  
   * [02_2 NumPy Tutorial](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_2-NumPy-Tutorial)  
   * [02_3 NumPy Functions](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_3-NumPy-Functions)  
-  * [02_4 Install SciPy](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_1-Install-SciPy)  
+  * [02_4 Install SciPy](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/02_4-Install-SciPy)  
 * [03 Matplotlib](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/03-Matplotlib)  
   * [03_1 Install Matplotlib](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/03_1-Install-Matplotlib)  
 * [04 gnuplot](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04-gnuplot)  
