@@ -7,7 +7,7 @@
 * [linspace](#linspace)
 * [arange](#arange)
 * [rand](#rand)
-* [ranf](#ranf)
+* [ranf, random, sample, random_sample](#ranf)
 * [randint](#randint)
 * [diff](#diff)
 * [gradient](#gradient)
@@ -127,6 +127,8 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 ```
 
 ## ranf
+
+(`random.ranf`, `random.random`, `random.sample`, `random.random_sample`은 모두 같은 함수이다.)
 
 `random.ranf()`는 0과 1 사이의 임의의 수를 리턴한다.
 
