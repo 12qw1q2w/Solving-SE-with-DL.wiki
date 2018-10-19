@@ -181,6 +181,8 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 
 ```python
 >>> import numpy as np
+>>> np.random.randint(10, size=10)
+array([1, 8, 3, 5, 3, 3, 5, 3, 4, 5])
 >>> np.random.randint(10, size=(3, 4))
 array([[2, 8, 0, 5],
        [0, 1, 0, 0],
