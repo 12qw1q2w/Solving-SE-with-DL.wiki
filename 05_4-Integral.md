@@ -185,31 +185,7 @@ print(romb(x**2, 1/n))
 
 > 0.3333333333333333
 
-위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다. 이 함수를 이용해서 `integral` 함수를 아래와 같이 정의할 수 있다.
-
-```python
-import numpy as np
-from scipy.integrate import romb
-
-def integral(f, a, b, k=7):
-    n = 2**k
-    x = np.linspace(a, b, n+1)
-    return romb(f(x), (b - a) / n)
-```
-
-아래는 이 함수를 이용해서 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 구하는 코드이다.
-
-```python
-import numpy as np
-from scipy.integrate import romb
-
-def integral(f, a, b, k=7):
-    n = 2**k
-    x = np.linspace(a, b, n+1)
-    return romb(f(x), (b - a) / n)
-
-print(integral(lambda x: x**2, 0, 1))
-```
+위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다.
 
 ## 부정적분
 
