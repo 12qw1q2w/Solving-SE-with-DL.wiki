@@ -106,7 +106,7 @@ array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
 0.6352494690503867
 ```
 
-`random.rand(d)`은 d가 자연수일 때 0과 1 사이의 임의의 수로 이루어진 d차원 array를 리턴한다.
+`random.rand(d)`는 d가 자연수일 때 0과 1 사이의 임의의 수로 이루어진 d차원 array를 리턴한다.
 
 ```python
 >>> import numpy as np
