@@ -2,6 +2,8 @@
 * [사다리꼴 공식 (Trapezoidal Formula)](#trapezoidal-formula)
 * [Boole 공식 (Boole Formula)](#boole-formula)
 * [NumPy의 trapz 함수를 이용한 적분](#numpy의-trapz-함수를-이용한-적분)
+* [SciPy의 quad 함수를 이용한 적분](#scipy의-quad-함수를-이용한-적분)
+* [SciPy의 romberg 함수를 이용한 적분](#scipy의-romberg-함수를-이용한-적분)
 * [SciPy의 romb 함수를 이용한 적분](#scipy의-romb-함수를-이용한-적분)
 * [부정적분](#부정적분)
 
