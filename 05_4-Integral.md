@@ -182,9 +182,9 @@ x = np.linspace(0, 1, n+1)
 print(romb(x**2, 1/n))
 ```
 
-위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다.
-
 > 0.3333333333333333
+
+위에서 `x`는 반드시 ![](http://latex.codecogs.com/png.latex?2%5Ek&plus;1)개의 원소를 가지는 array를 사용해야 한다.
 
 아래는 `romb` 함수를 이용해서 `integral` 함수를 정의하고 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cint_0%5E1x%5E2%5C%2Cdx)의 값을 출력하는 코드이다.
 
