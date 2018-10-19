@@ -9,6 +9,7 @@
 * [rand](#rand)
 * [ranf, random, sample, random_sample](#ranf)
 * [randint](#randint)
+* [random_integers](#random_integers)
 * [diff](#diff)
 * [gradient](#gradient)
 * [trapz](#trapz)
