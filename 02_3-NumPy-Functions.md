@@ -6,7 +6,7 @@
 * [mean](#mean)
 * [linspace](#linspace)
 * [arange](#arange)
-* [random](#random)
+* [rand](#rand)
 * [randint](#randint)
 * [diff](#diff)
 * [gradient](#gradient)
@@ -98,15 +98,15 @@ array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
 
 ## random
 
-`random.random()`은 0과 1 사이의 임의의 수를 리턴한다.
+`random.rand()`는 0과 1 사이의 임의의 수를 리턴한다.
 
 ```python
 >>> import numpy as np
->>> np.random.random()
+>>> np.random.rand()
 0.6352494690503867
 ```
 
-`random.random(n)`은 n이 자연수일 때 0과 1 사이의 임의의 수로 이루어진 n차원 array를 리턴한다.
+`random.rand(d)`은 d가 자연수일 때 0과 1 사이의 임의의 수로 이루어진 d차원 array를 리턴한다.
 
 ```python
 >>> import numpy as np
@@ -115,11 +115,11 @@ array([0.04846683, 0.73893149, 0.81261728, 0.08308334, 0.35796101,
        0.82135392, 0.25354089, 0.77879181, 0.84032777, 0.72779242])
 ```
 
-`random.random(s)`는 `s`가 자연수로 이루어진 tuple일 때 (예를 들면 `(3, 4)`) shape이 `s`이고 0과 1 사이의 임의의 수로 이루어진 array를 리턴한다.
+`random.rand(d0, d1, ..., dn)`은 d0, d1, ..., dn이 양의 정수일 때 shape이 `(d0, d1, ..., dn)`이고 0과 1 사이의 임의의 수로 이루어진 array를 리턴한다.
 
 ```python
 >>> import numpy as np
->>> np.random.random((3, 4))
+>>> np.random.random(3, 4)
 array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
        [0.75927869, 0.25154394, 0.22738551, 0.9611903 ],
        [0.42942797, 0.12555459, 0.68298284, 0.33005533]])
