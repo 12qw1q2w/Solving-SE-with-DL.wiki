@@ -161,7 +161,7 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 
 ## randint
 
-`random.randint(a, b)`는 `a` 이상 `b-1` 이하의 임의의 정수를 리턴한다.
+`random.randint(a, b)`는 `a` 이상 `b` 미만인 임의의 정수를 리턴한다.
 
 ```python
 >>> import numpy as np
@@ -169,7 +169,7 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 16
 ```
 
-`random.randint(a)`는 `random.randint(0, a)`와 같다. 즉 `0` 이상 `a-1` 이하의 임의의 정수를 리턴한다.
+`random.randint(a)`는 `random.randint(0, a)`와 같다. 즉 `0` 이상 `a` 미만인 임의의 정수를 리턴한다.
 
 ```python
 >>> import numpy as np
@@ -184,6 +184,38 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 >>> np.random.randint(10, size=10)
 array([1, 8, 3, 5, 3, 3, 5, 3, 4, 5])
 >>> np.random.randint(10, size=(3, 4))
+array([[2, 8, 0, 5],
+       [0, 1, 0, 0],
+       [8, 0, 2, 8]])
+```
+
+## random_integers
+
+`random.random_integers`는 `random.randint`와 거의 같지만 `randint`는 구간 [a, b), `random_integers`는 구간 [a, b]의 임의의 정수를 리턴한다는 차이가 있다.
+
+`random.random_integers(a, b)`는 `a` 이상 `b` 이하인 임의의 정수를 리턴한다.
+
+```python
+>>> import numpy as np
+>>> np.random.random_integers(0, 32)
+16
+```
+
+`random.random_integers(a)`는 `random.random_integers(0, a)`와 같다. 즉 `0` 이상 `a` 이하인 임의의 정수를 리턴한다.
+
+```python
+>>> import numpy as np
+>>> np.random.random_integers(10)
+7
+```
+
+`size` 인수는 리턴될 array의 shape이 된다.
+
+```python
+>>> import numpy as np
+>>> np.random.random_integers(10, size=10)
+array([1, 8, 3, 5, 3, 3, 5, 3, 4, 5])
+>>> np.random.random_integers(10, size=(3, 4))
 array([[2, 8, 0, 5],
        [0, 1, 0, 0],
        [8, 0, 2, 8]])
