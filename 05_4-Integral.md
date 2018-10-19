@@ -2,6 +2,7 @@
 * [사다리꼴 공식 (Trapezoidal Formula)](#trapezoidal-formula)
 * [Boole 공식 (Boole Formula)](#boole-formula)
 * [NumPy의 trapz 함수를 이용한 적분](#numpy의-trapz-함수를-이용한-적분)
+* [SciPy의 romb 함수를 이용한 적분](#scipy의-romb-함수를-이용한-적분)
 * [부정적분](#부정적분)
 
 ## Rectangular Formula
@@ -168,10 +169,10 @@ import numpy as np
 from scipy.integrate import romb
 
 k = 7
-bins = 2**k
+n = 2**k
 
-x = np.linspace(0, 1, bins+1)
-print(romb(x**2, 1/bins))
+x = np.linspace(0, 1, n+1)
+print(romb(x**2, 1/n))
 ```
 
 > 0.3333333333333333
