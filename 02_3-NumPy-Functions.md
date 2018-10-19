@@ -173,13 +173,19 @@ array([[0.47623797, 0.4588684 , 0.02267755, 0.45727426],
 
 ```python
 >>> import numpy as np
+>>> np.random.randint(10)
+7
+```
+
+`size` 인수는 리턴될 array의 shape이 된다.
+
+```python
+>>> import numpy as np
 >>> np.random.randint(10, size=(3, 4))
 array([[2, 8, 0, 5],
        [0, 1, 0, 0],
        [8, 0, 2, 8]])
 ```
-
-`size` 인수는 리턴될 array의 shape이 된다.
 
 ## diff
 `diff` 함수는 array를 인수로 받아서 이웃한 element의 차를 element로 갖는 array를 리턴한다.  
