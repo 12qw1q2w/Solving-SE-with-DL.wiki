@@ -157,7 +157,15 @@ print(quad(lambda x: x**2, 0, 1)[0])
 
 ## SciPy의 romberg 함수를 이용한 적분
 
-`scipy.integrate.romberg(f, a, b)`는 
+`scipy.integrate.romberg(f, a, b)`는 ![](http://latex.codecogs.com/png.latex?%5Cint_a%5Ebf%28x%29%5C%2Cdx)의 값을 출력한다.
+
+```python
+from scipy.integrate import romberg
+
+print(romberg(lambda x: x**2, 0, 1))
+```
+
+> 0.3333333333333333
 
 ## SciPy의 romb 함수를 이용한 적분
 
