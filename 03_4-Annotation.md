@@ -397,8 +397,30 @@ ax.yaxis.set_major_locator(ticker.MultipleLocator(50)) # y축 큰 눈금 간격 
 ax.yaxis.set_minor_locator(ticker.MultipleLocator(10)) # y축 작은 눈금 간격 정의
 
 plt.plot(x, x**2)
-plt.grid(ls = 'dotted')
+plt.grid(ls = 'dotted') # 격자 추가
 plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-18.png)
+
+`grid` 함수의 `which` 인수를 이용해서 작은 눈금의 격자를 추가할 수 있다. `which` 인수로 사용가능한 값은 `'major'`, `'minor'`, `'both'`가 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import matplotlib.ticker as ticker
+
+x = np.linspace(-15, 15, 100)
+
+ax = plt.axes()
+ax.xaxis.set_major_locator(ticker.MultipleLocator(5))  # x축 큰 눈금 간격 정의
+ax.xaxis.set_minor_locator(ticker.MultipleLocator(1))  # x축 작은 눈금 간격 정의
+ax.yaxis.set_major_locator(ticker.MultipleLocator(50)) # y축 큰 눈금 간격 정의
+ax.yaxis.set_minor_locator(ticker.MultipleLocator(10)) # y축 작은 눈금 간격 정의
+
+plt.plot(x, x**2)
+plt.grid(ls = 'dotted', which='minor') # 격자 추가
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-19.png)
