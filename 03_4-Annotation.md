@@ -403,7 +403,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-18.png)
 
-`grid` 함수의 `which` 인수를 이용해서 작은 눈금의 격자를 추가할 수 있다. `which` 인수로 사용가능한 값은 `'major'`, `'minor'`, `'both'`가 있다.
+`pyplot.grid` 함수의 `which` 인수를 이용해서 작은 눈금의 격자를 추가할 수 있다. `which` 인수로 사용가능한 값은 `'major'`, `'minor'`, `'both'`가 있다.
 
 ```python
 import numpy as np
