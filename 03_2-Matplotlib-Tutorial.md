@@ -121,3 +121,19 @@ plt.show()
 |y|노랑(Yellow)|
 |c|청록(Cyan)|
 |m|자홍(Magenta)|
+
+```python
+import matplotlib.pyplot as plt
+
+plt.plot([0, 1], [8, 8], color='r')
+plt.plot([0, 1], [7, 7], color='g')
+plt.plot([0, 1], [6, 6], color='b')
+plt.plot([0, 1], [5, 5], color='k')
+plt.plot([0, 1], [4, 4], color='w')
+plt.plot([0, 1], [3, 3], color='y')
+plt.plot([0, 1], [2, 2], color='c')
+plt.plot([0, 1], [1, 1], color='m')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-08.png)
