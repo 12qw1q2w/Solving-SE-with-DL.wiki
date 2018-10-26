@@ -17,7 +17,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-01.png)
 
-구간 ![](http://latex.codecogs.com/png.latex?%5B0%2C2%5Cpi%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3D%5Csin%20x)의 그래프를 그리기 위해서는 아래 스크립트를 입력하고 저장 후 실행하면 된다.
+구간 ![](http://latex.codecogs.com/png.latex?%5B0%2C2%5Cpi%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3D%5Csin%20x)와 ![](http://latex.codecogs.com/png.latex?y%3D%5Ccos%20x)의 그래프를 그리기 위해서는 아래 스크립트를 입력하고 저장 후 실행하면 된다.
 
 ```python
 import numpy as np
