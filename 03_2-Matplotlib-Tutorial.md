@@ -105,6 +105,6 @@ import matplotlib.pyplot as plt
 x = np.linspace(-2, 2, 100)
 plt.plot(x, x**2, color='red')
 plt.show()
-'''
+```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-07.png)
