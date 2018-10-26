@@ -127,8 +127,6 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-12.png)
 
-![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-13.png)
-
 ## 선 패턴 설정
 
 아래와 같이 `linestyle` 인수를 이용해서 선 패턴을 지정할 수 있다.
