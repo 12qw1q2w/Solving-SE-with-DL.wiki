@@ -2,6 +2,7 @@
 * [레이블 추가](#레이블-추가)
 * [텍스트 추가](#텍스트-추가)
   * [텍스트 정렬](#텍스트-정렬)
+  * [텍스트 상자](#텍스트-상자)
 
 ## 제목 추가
 
@@ -91,3 +92,16 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-04.png)
+
+### 텍스트 상자
+
+아래와 같이 텍스트 상자를 추가할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.text(0.5, 0.5, 'text', bbox={})
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-05.png)
