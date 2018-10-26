@@ -2,6 +2,7 @@
 * [두 축의 scale을 동일하게 설정](#두-축의-scale을-동일하게-설정)
 * [x축과 y축의 범위 설정](#x축과-y축의-범위-설정)
 * [그림 크기 설정](#그림-크기-설정)
+* [부그림 삽입](#부그림-삽입)
 
 ## 여러개의 그림 그리기
 
@@ -199,3 +200,27 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-10.png)
+
+## 부그림 삽입
+
+`pyplot.axes` 함수를 이용해서 부그림을 삽입할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+plt.plot(x, x**2)
+
+x = np.linspace(0, 2*np.pi, 100)
+
+plt.axes([0.2, 0.6, 0.25, 0.25]) # 부영역 생성
+plt.plot(x, np.sin(x)) # 부그림 추가
+
+plt.axes([0.6, 0.6, 0.25, 0.25]) # 부영역 생성
+plt.plot(x, np.cos(x)) # 부그림 추가
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-11.png)
