@@ -3,6 +3,7 @@
 * [텍스트 추가](#텍스트-추가)
   * [텍스트 정렬](#텍스트-정렬)
   * [텍스트 상자](#텍스트-상자)
+* [화살표 추가](#화살표-추가)
 
 ## 제목 추가
 
@@ -184,3 +185,28 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-08.png)
+
+## 화살표 추가
+
+`pyplot.annotate` 함수를 이용해서 아래와 같이 화살표를 추가할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+
+plt.plot(x, x**2, color='black')
+
+plt.annotate(
+    'minimum',
+    xytext = (0, 1), # 텍스트의 위치
+    xy = (0, 0),     # 화살표 끝의 위치
+    ha = 'center',   # 텍스트를 가운데로 정렬
+    arrowprops={}
+    )
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-09.png)
