@@ -278,7 +278,7 @@ plt.show()
 
 `loc` 인수로 범례의 위치를 설정할 수 있다. 사용가능한 값은  
 `'upper left'`, `'upper center'`, `'upper right'`,  
-`'center left'`, `'center'`, `'upper right'`,  
+`'center left'`, `'center'`, `'center right'`,  
 `'lower left'`, `'lower center'`, `'lower right'`  
 이다.
 
