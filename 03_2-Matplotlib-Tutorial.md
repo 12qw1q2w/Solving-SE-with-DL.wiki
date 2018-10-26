@@ -171,3 +171,19 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-10.png)
+
+`'0.75'` 처럼 0 이상 1 이하의 값을 따옴표 사이에 넣으면 회색을 정의할 수 있다. 0에 가까울수록 어둡고 1에 가까울수록 밝은 색이다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.plot([0, 1], [5, 5], color='0.0')
+plt.plot([0, 1], [4, 4], color='0.2')
+plt.plot([0, 1], [3, 3], color='0.4')
+plt.plot([0, 1], [2, 2], color='0.6')
+plt.plot([0, 1], [1, 1], color='0.8')
+plt.plot([0, 1], [0, 0], color='1.0')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-11.png)
