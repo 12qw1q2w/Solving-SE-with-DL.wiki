@@ -89,6 +89,6 @@ plt.subplot2grid(grid_size, (0, 1), rowspan = 2) # (0, 1) 위치에 그림 생�
 plt.plot(x, np.tan(x))
 
 plt.show()
-'''
+```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-04.png)
