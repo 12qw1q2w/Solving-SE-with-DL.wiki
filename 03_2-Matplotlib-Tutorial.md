@@ -7,6 +7,7 @@
 * [막대 그래프 그리기](#막대-그래프-그리기)
 * [선 패턴 설정](#선-패턴-설정)
 * [선 굵기 설정](#선-굵기-설정)
+* [채우기 패턴 설정](#채우기-패턴-설정)
 
 ## 함수의 그래프 그리기
 
@@ -268,3 +269,26 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-15.png)
+
+## 채우기 패턴 설정
+
+아래와 같이 `hatch` 인수로 채우기 패턴을 지정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.bar(0, 1, color='white', edgecolor='black')
+plt.bar(1, 1, color='white', edgecolor='black', hatch='/')
+plt.bar(2, 1, color='white', edgecolor='black', hatch='\\')
+plt.bar(3, 1, color='white', edgecolor='black', hatch='|')
+plt.bar(4, 1, color='white', edgecolor='black', hatch='-')
+plt.bar(5, 1, color='white', edgecolor='black', hatch='+')
+plt.bar(6, 1, color='white', edgecolor='black', hatch='x')
+plt.bar(7, 1, color='white', edgecolor='black', hatch='o')
+plt.bar(8, 1, color='white', edgecolor='black', hatch='O')
+plt.bar(9, 1, color='white', edgecolor='black', hatch='.')
+plt.bar(10, 1, color='white', edgecolor='black', hatch='*')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-16.png)
