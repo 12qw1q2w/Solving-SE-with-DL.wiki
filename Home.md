@@ -15,6 +15,7 @@
   * [03_2 Matplotlib Tutorial](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/03_2-Matplotlib-Tutorial)  
   * [03_3 Color, Style](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/03_3-Color,-Style)  
   * [03_4 Annotation](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/03_4-Annotation)  
+  * [03_5 Figure](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/03_5-Figure)  
 * [04 gnuplot](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04-gnuplot)  
   * [04_1 Install gnuplot](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04_1-Install-gnuplot)  
   * [04_2 간단한 데이터 파일 작성](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04_2-간단한-데이터-파일-작성)  
