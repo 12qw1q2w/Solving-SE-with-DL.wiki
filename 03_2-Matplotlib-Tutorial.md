@@ -3,6 +3,7 @@
 * [함수의 그래프 그리기](#함수의-그래프-그리기)
 * [도함수의 그래프 그리기](#도함수의-그래프-그리기)
 * [점 그리기](#점-그리기)
+* [색상 지정하기](#색상-지정하기)
 
 ## 함수의 그래프 그리기
 
@@ -92,3 +93,18 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-06.png)
+
+## 색상 지정하기
+
+빨간색 그래프를 그리려면 다음 스크립트를 입력하고 저장 후 실행하면 된다. `color` 인수로 색깔을 지정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+plt.plot(x, x**2, color='red')
+plt.show()
+'''
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-07.png)
