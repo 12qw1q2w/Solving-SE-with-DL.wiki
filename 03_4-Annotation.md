@@ -309,7 +309,7 @@ import matplotlib.pyplot as plt
 x = np.linspace(-2, 2, 100)
 
 plt.plot(x, x**2)
-plt.grid()
+plt.grid() # 격자 추가
 plt.show()
 ```
 
