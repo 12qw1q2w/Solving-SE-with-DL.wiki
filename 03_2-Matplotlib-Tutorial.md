@@ -252,6 +252,8 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-14.png)
 
+## 선 굵기 설정
+
 아래와 같이 `linewidth` 인수를 이용해서 선 굵기를 지정할 수 있다.
 
 ```python
