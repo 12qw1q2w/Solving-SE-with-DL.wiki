@@ -3,6 +3,7 @@
 * [x축과 y축의 범위 설정](#x축과-y축의-범위-설정)
 * [그림 크기 설정](#그림-크기-설정)
 * [부그림 삽입](#부그림-삽입)
+* [log 척도 설정](#log-척도-설정)
 
 ## 여러개의 그림 그리기
 
@@ -224,3 +225,24 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-11.png)
+
+## log 척도 설정
+
+`pyplot.xscale`, `pyplot.yscale` 함수를 사용해서 x축 또는 y축을 log 척도로 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(1, 10, 100)
+
+plt.plot(x, x, label='x')
+plt.plot(x, np.log(x), label='log(x)')
+plt.plot(x, np.exp(x), label='exp(x)')
+
+plt.yscale('log') # y축을 log 척도로 설정
+plt.legend()      # 범례 생성
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-12.png)
