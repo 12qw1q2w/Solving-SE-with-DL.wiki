@@ -269,7 +269,7 @@ plt.show()
 
 ## 극좌표 설정
 
-`plt.axes(polar = True)`를 사용하여 극좌표로 설정할 수 있다.
+`pyplot.axes`의 `polar`인수를 사용하여 극좌표로 설정할 수 있다.
 
 ```python
 import numpy as np
