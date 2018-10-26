@@ -68,3 +68,27 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-03.png)
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+grid_size = [2, 2] # 화면을 2행 2열로 나눈다.
+
+x = np.linspace(0, 2*np.pi, 100)
+
+plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치에 그림 생성
+plt.plot(x, np.sin(x))
+
+plt.subplot2grid(grid_size, (1, 0)) # (1, 0) 위치에 그림 생성
+plt.plot(x, np.cos(x))
+
+x = np.linspace(-np.pi/3, np.pi/3, 100)
+
+plt.subplot2grid(grid_size, (0, 1), rowspan = 2) # (0, 1) 위치에 그림 생성, 그림을 2개 행으로 넓힘
+plt.plot(x, np.tan(x))
+
+plt.show()
+'''
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-04.png)
