@@ -5,6 +5,7 @@
   * [텍스트 상자](#텍스트-상자)
 * [화살표 추가](#화살표-추가)
 * [범례 추가](#범례-추가)
+* [격자 추가](#격자-추가)
 
 ## 제목 추가
 
@@ -296,3 +297,20 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-13.png)
+
+## 격자 추가
+
+`pyplot.grid` 함수를 사용해서 격자를 추가할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+
+plt.plot(x, x**2)
+plt.grid()
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-14.png)
