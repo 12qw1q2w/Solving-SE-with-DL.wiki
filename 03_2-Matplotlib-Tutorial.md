@@ -10,6 +10,7 @@
 * [채우기 패턴 설정](#채우기-패턴-설정)
 * [점 스타일 설정](#점-스타일-설정)
 * [점 크기 설정](#점-크기-설정)
+* [기본 설정](#기본-설정)
 
 ## 함수의 그래프 그리기
 
@@ -376,3 +377,25 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-20.png)
+
+## 기본 설정
+
+아래와 같이 배경, 축, 레이블 등의 색상과 선의 기본 두께를 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+
+mpl.rc('figure', facecolor='gray')
+mpl.rc('axes', facecolor='black', edgecolor='red')
+mpl.rc('xtick', color='blue')
+mpl.rc('ytick', color='blue')
+mpl.rc('lines', linewidth=1)
+
+x = np.linspace(-2, 2, 100)
+plt.plot(x, x**2, color='white')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-21.png)
