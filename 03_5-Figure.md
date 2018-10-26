@@ -92,3 +92,25 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-04.png)
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+grid_size = [2, 2] # 화면을 2행 2열로 나눈다.
+
+x = np.linspace(-2, 2, 100)
+
+plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치에 그림 생성
+plt.plot(x, x**2)
+
+plt.subplot2grid(grid_size, (0, 1)) # (0, 1) 위치에 그림 생성
+plt.plot(x, 2*x)
+
+plt.subplot2grid(grid_size, (1, 0), colspan = 2) # (1, 0) 위치에 그림 생성, 그림을 2개 열로 넓힘
+plt.plot(x, np.exp(-x**2))
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-05.png)
