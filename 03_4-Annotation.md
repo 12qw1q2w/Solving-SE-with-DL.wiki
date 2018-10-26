@@ -314,3 +314,18 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-14.png)
+
+아래와 같이 `lw` 인수로 굵기, `ls` 인수로 스타일, `c` 인수로 색상을 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+
+plt.plot(x, x**2)
+plt.grid(linewidth = 2, linestyle = '--', color = '0.9')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-15.png)
