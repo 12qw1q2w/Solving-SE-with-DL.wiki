@@ -55,7 +55,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-03.png)
 
-# 점 그리기
+## 점 그리기
 
 점 ![](http://latex.codecogs.com/png.latex?%280%2C0%29)을 그리려면 아래 스크립트를 입력하고 저장후 실행하면 된다.
 
