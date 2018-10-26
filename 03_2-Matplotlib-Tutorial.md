@@ -67,3 +67,15 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-04.png)
+
+아래는 100개의 점을 무작위로 그리는 스크립트이다. (`rand` 함수에 관해서는 [02_3 NumPy Functions](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/02_3-NumPy-Functions#rand) 참고)
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+plt.scatter(np.random.rand(100), np.random.rand(100))
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-04.png)
