@@ -276,11 +276,14 @@ import matplotlib.pyplot as plt
 
 mpl.rc('figure', facecolor='gray')
 mpl.rc('axes', facecolor='black', edgecolor='red')
+mpl.rc('text', color='yellow')
 mpl.rc('xtick', color='blue')
 mpl.rc('ytick', color='blue')
 mpl.rc('lines', linewidth=1)
 
 x = np.linspace(-2, 2, 100)
+
+plt.title('Title')
 plt.plot(x, x**2, color='white')
 plt.show()
 ```
