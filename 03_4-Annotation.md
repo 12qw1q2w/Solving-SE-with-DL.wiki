@@ -210,3 +210,29 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-09.png)
+
+아래와 같이 화살표의 색상을 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+
+plt.plot(x, x**2, color='black')
+
+plt.annotate(
+    'minimum',
+    xytext = (0, 1),          # 텍스트의 위치
+    xy = (0, 0),              # 화살표 끝의 위치
+    ha = 'center',            # 텍스트를 가운데로 정렬
+    arrowprops={
+        'facecolor': 'white', # 화살표의 색상
+        'edgecolor': 'red'    # 화살표 가장자리의 색상
+        }
+    )
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-10.png)
