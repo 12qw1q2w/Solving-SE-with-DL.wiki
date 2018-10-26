@@ -156,7 +156,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-09.png)
 
-4번째 성분으로 투명도를 정의할 수 있다. 0 이상 1 이하의 값이고 0에 가까울수록 투명하고 1에 가까울수록 선명하다.
+4번째 성분으로 투명도를 정의할 수 있다. 0 이상 1 이하의 값이고 0에 가까울수록 선명하고 1에 가까울수록 투명하다.
 
 ```python
 import matplotlib.pyplot as plt
