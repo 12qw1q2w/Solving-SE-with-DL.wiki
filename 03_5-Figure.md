@@ -8,9 +8,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-x = np.linspace(0, 2*np.pi, 100)
-
 grid_size = [2, 1] # 화면을 2행 1열로 나눈다.
+
+x = np.linspace(0, 2*np.pi, 100)
 
 plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치에 그림 생성
 plt.plot(x, np.sin(x))
@@ -27,9 +27,9 @@ plt.show()
 import numpy as np
 import matplotlib.pyplot as plt
 
-x = np.linspace(-2, 2, 100)
-
 grid_size = [1, 2] # 화면을 1행 2열로 나눈다.
+
+x = np.linspace(-2, 2, 100)
 
 plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치에 그림 생성
 plt.plot(x, x**2)
