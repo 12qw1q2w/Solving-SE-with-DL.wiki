@@ -1,6 +1,7 @@
 * [제목 추가](#제목-추가)
 * [레이블 추가](#레이블-추가)
 * [텍스트 추가](#텍스트-추가)
+  * [텍스트 정렬](#텍스트-정렬)
 
 ## 제목 추가
 
@@ -54,3 +55,39 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-03.png)
+
+### 텍스트 정렬
+
+아래와 같이 `va`, `ha` 인수를 이용해서 텍스트를 정렬할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.scatter(1, 0, color='black', s=10)
+plt.text(1, 0, 'text')
+
+plt.scatter(1, -1, color='black', s=10)
+plt.text(1, -1, "va='center'", va='center')
+
+plt.scatter(2, -1, color='black', s=10)
+plt.text(2, -1, "va='top'", va='top')
+
+plt.scatter(3, -1, color='black', s=10)
+plt.text(3, -1, "va='bottom'", va='bottom')
+
+plt.scatter(4, -1, color='black', s=10)
+plt.text(4, -1, "va='baseline'", va='baseline')
+
+plt.scatter(1, -2, color='black', s=10)
+plt.text(1, -2, "ha='center'", ha='center')
+
+plt.scatter(2, -2, color='black', s=10)
+plt.text(2, -2, "ha='left'", ha='left')
+
+plt.scatter(3, -2, color='black', s=10)
+plt.text(3, -2, "ha='right'", ha='right')
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-04.png)
