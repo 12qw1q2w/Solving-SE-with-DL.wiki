@@ -257,10 +257,10 @@ plt.show()
 ```python
 import matplotlib.pyplot as plt
 
-plt.plot([0, 1], [4, 4], color='black', linestyle='solid')
-plt.plot([0, 1], [3, 3], color='black', linestyle='dashed')
-plt.plot([0, 1], [2, 2], color='black', linestyle='dotted')
-plt.plot([0, 1], [1, 1], color='black', linestyle='dashdot')
+plt.plot([0, 1], [4, 4], color='black', linewidth=1)
+plt.plot([0, 1], [3, 3], color='black', linewidth=2)
+plt.plot([0, 1], [2, 2], color='black', linewidth=3)
+plt.plot([0, 1], [1, 1], color='black', linewidth=4)
 plt.show()
 ```
 
