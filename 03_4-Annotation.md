@@ -6,6 +6,7 @@
 * [화살표 추가](#화살표-추가)
 * [범례 추가](#범례-추가)
 * [격자 추가](#격자-추가)
+* [도형 추가](#도형-추가)
 
 ## 제목 추가
 
@@ -329,3 +330,34 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-15.png)
+
+## 도형 추가
+
+아래와 같이 도형을 추가할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+# 원
+shape = patches.Circle((0, 0), radius = 1)
+plt.gca().add_patch(shape)
+
+# 직사각형
+shape = patches.Rectangle((2, 0), 2, 1)
+plt.gca().add_patch(shape)
+
+# 타원
+shape = patches.Ellipse((0, -2), 2, 1)
+plt.gca().add_patch(shape)
+
+# 기울어진 타원
+shape = patches.Ellipse((3, -2), 2, 1, angle = 45)
+plt.gca().add_patch(shape)
+
+plt.grid(ls = 'dotted')
+plt.axis('scaled')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-16.png)
