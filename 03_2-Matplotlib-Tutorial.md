@@ -259,6 +259,7 @@ plt.show()
 ```python
 import matplotlib.pyplot as plt
 
+plt.plot([0, 1], [5, 5], color='black', linewidth=0.5)
 plt.plot([0, 1], [4, 4], color='black', linewidth=1)
 plt.plot([0, 1], [3, 3], color='black', linewidth=2)
 plt.plot([0, 1], [2, 2], color='black', linewidth=3)
