@@ -4,6 +4,7 @@
   * [01_1 Install Python](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_1-Install-Python)  
   * [01_2 IDLE 사용법](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_2-IDLE-사용법)  
   * [01_3 내장 함수](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_3-내장-함수)  
+  * [01_4 외장 함수](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_4-외장-함수)  
 * [02 NumPy, SciPy](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/02-NumPy,-SciPy)  
   * [02_1 Install NumPy](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_1-Install-NumPy)  
   * [02_2 NumPy Tutorial](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/02_2-NumPy-Tutorial)  
