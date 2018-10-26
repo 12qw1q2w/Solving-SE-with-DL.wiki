@@ -248,6 +248,6 @@ plt.plot([0, 1], [3, 3], color='black', linestyle='dashed')
 plt.plot([0, 1], [2, 2], color='black', linestyle='dotted')
 plt.plot([0, 1], [1, 1], color='black', linestyle='dashdot')
 plt.show()
-'''
+```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-14.png)
