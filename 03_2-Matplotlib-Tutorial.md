@@ -96,7 +96,7 @@ plt.show()
 
 ## 색상 지정하기
 
-빨간색 그래프를 그리려면 다음 스크립트를 입력하고 저장 후 실행하면 된다. `color` 인수로 색깔을 지정할 수 있다. `'r'`은 red를 의미한다.
+빨간색 그래프를 그리려면 다음 스크립트를 입력하고 저장 후 실행하면 된다. `color` 인수로 색깔을 지정할 수 있다. `'r'`은 red의 별칭이다.
 
 ```python
 import numpy as np
@@ -108,3 +108,16 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-07.png)
+
+다음 도표는 몇가지 색상들의 별칭이다.
+
+|별칭|색상|
+|:-:|:-:|
+|r|빨강(Red)|
+|g|초록(Green)|
+|b|파랑(Blue)|
+|k|검정(Black)|
+|w|하양(White)|
+|y|노랑(Yellow)|
+|c|청록(Cyan)|
+|m|자홍(Magenta)|
