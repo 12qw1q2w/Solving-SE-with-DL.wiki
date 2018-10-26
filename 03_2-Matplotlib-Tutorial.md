@@ -327,3 +327,17 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-17.png)
+
+아래와 같이 점과 꺽은선 그래프를 함께 표시할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 10)
+
+plt.plot(x, x**2, color='black', marker='o')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-18.png)
