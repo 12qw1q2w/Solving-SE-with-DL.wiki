@@ -4,6 +4,7 @@
 * [도함수의 그래프 그리기](#도함수의-그래프-그리기)
 * [점 그리기](#점-그리기)
 * [색상 지정하기](#색상-지정하기)
+* [막대 그래프 그리기](#막대-그래프-그리기)
 
 ## 함수의 그래프 그리기
 
@@ -215,3 +216,20 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-12.png)
+
+## 막대 그래프 그리기
+
+아래와 같이 막대 그래프를 그릴 수 있다. 아래는 ![](http://latex.codecogs.com/png.latex?x%3D0%2C1%2C%5Ccdots%2C10)에서 ![](http://latex.codecogs.com/png.latex?x%5E2)의 꺽은선 그래프와 막대 그래프를 그리는 스크립트이다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.arange(0, 11)
+y = x**2
+plt.plot(x, y, color='black')                   # 꺽은선 그래프
+plt.bar(x, y, color='white', edgecolor='black') # 막대 그래프
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-13.png)
