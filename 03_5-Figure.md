@@ -269,7 +269,7 @@ plt.show()
 
 ## 극좌표 설정
 
-`pyplot.axes`의 `polar`인수를 사용하여 극좌표로 설정할 수 있다.
+`pyplot.axes`의 `polar`인수를 사용하여 극좌표로 설정할 수 있다. 각도의 단위는 라디안을 사용한다.
 
 ```python
 import numpy as np
@@ -278,7 +278,7 @@ import matplotlib.pyplot as plt
 plt.axes(polar = True) # 극좌표 설정
 
 x = np.linspace(0, 4*np.pi, 100)
-plt.plot(x, x)
+plt.plot(x, x) # 첫번째 인수가 각도, 두번째 인수가 거리
 
 plt.show()
 ```
