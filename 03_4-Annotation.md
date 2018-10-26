@@ -154,3 +154,33 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-07.png)
+
+`pad` 값을 이용해서 텍스트와 상자 사이의 여백을 조정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.text(0.5, 0.7, 'text', bbox={
+    'pad': 0
+    })
+
+plt.text(0.5, 0.6, 'text', bbox={
+    'pad': 2
+    })
+
+plt.text(0.5, 0.5, 'text', bbox={
+    'pad': 4
+    })
+
+plt.text(0.5, 0.4, 'text', bbox={
+    'pad': 6
+    })
+
+plt.text(0.5, 0.3, 'text', bbox={
+    'pad': 8
+    })
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-08.png)
