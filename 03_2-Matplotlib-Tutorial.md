@@ -137,3 +137,21 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-08.png)
+
+아래와 같이 `color`를 RGB 성분으로 정의할 수 있다. 첫번째 성분이 R(빨강), 두번째 성분이 G(초록), 세번째 성분이 B(파랑)이다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.plot([0, 1], [8, 8], color=(0, 0, 0))
+plt.plot([0, 1], [7, 7], color=(1, 0, 0))
+plt.plot([0, 1], [6, 6], color=(0, 1, 0))
+plt.plot([0, 1], [5, 5], color=(0, 0, 1))
+plt.plot([0, 1], [4, 4], color=(1, 1, 0))
+plt.plot([0, 1], [3, 3], color=(0, 1, 1))
+plt.plot([0, 1], [2, 2], color=(1, 0, 1))
+plt.plot([0, 1], [1, 1], color=(1, 1, 1))
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-09.png)
