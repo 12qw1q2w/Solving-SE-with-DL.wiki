@@ -78,4 +78,4 @@ plt.scatter(np.random.rand(100), np.random.rand(100))
 plt.show()
 ```
 
-![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-04.png)
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-05.png)
