@@ -236,3 +236,21 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-10.png)
+
+`arrowprops` 인수의 `'arrowstyle'` 값으로 화살표의 스타일을 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+plt.annotate('1', xytext = (0.2, 0.8), xy = (0.8, 0.8), arrowprops={})
+plt.annotate('2', xytext = (0.2, 0.7), xy = (0.8, 0.7), arrowprops={'arrowstyle': '->'})
+plt.annotate('3', xytext = (0.2, 0.6), xy = (0.8, 0.6), arrowprops={'arrowstyle': '<-'})
+plt.annotate('4', xytext = (0.2, 0.5), xy = (0.8, 0.5), arrowprops={'arrowstyle': '-'})
+plt.annotate('5', xytext = (0.2, 0.4), xy = (0.8, 0.4), arrowprops={'arrowstyle': 'wedge'})
+plt.annotate('6', xytext = (0.2, 0.3), xy = (0.8, 0.3), arrowprops={'arrowstyle': 'simple'})
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-11.png)
