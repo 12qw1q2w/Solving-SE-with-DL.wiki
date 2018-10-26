@@ -100,6 +100,7 @@ plt.show()
 * [RGB로 정의하기](#RGB로-정의하기)
 * [RGB와 투명도로 정의하기](#RGB와-투명도로-정의하기)
 * [회색 계열](#회색-계열)
+* [점의 가장자리 색상 지정하기](#점의-가장자리-색상-지정하기)
 
 ### 미리 정의된 색상
 
@@ -200,3 +201,16 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-11.png)
+
+### 점의 가장자리 색상 지정하기
+
+`edgecolor` 인수로 점의 가장자리 색상을 지정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.scatter(0, 0, color=(1, 1, 1), edgecolor=(0, 0, 0))
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-12.png)
