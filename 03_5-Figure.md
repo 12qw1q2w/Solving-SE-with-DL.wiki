@@ -267,7 +267,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-13.png)
 
-##극좌표 설정
+## 극좌표 설정
 
 `plt.axes(polar = True)`를 사용하여 극좌표로 설정할 수 있다.
 
