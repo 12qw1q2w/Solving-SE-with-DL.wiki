@@ -324,7 +324,7 @@ import matplotlib.pyplot as plt
 x = np.linspace(-2, 2, 100)
 
 plt.plot(x, x**2)
-plt.grid(linewidth = 2, linestyle = '--', color = '0.9')
+plt.grid(lw = 2, ls = '--', c = '0.9')
 plt.show()
 ```
 
