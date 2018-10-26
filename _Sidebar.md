@@ -11,6 +11,7 @@
   * [02_4 Install SciPy](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/02_4-Install-SciPy)  
 * [03 Matplotlib](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/03-Matplotlib)  
   * [03_1 Install Matplotlib](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/03_1-Install-Matplotlib)  
+  * [03_2 Matplotlib Tutorial](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/03_2-Matplotlib-Tutorial)  
 * [04 gnuplot](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04-gnuplot)  
   * [04_1 Install gnuplot](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04_1-Install-gnuplot)  
   * [04_2 간단한 데이터 파일 작성](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/04_2-간단한-데이터-파일-작성)  
