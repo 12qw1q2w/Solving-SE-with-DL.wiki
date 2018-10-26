@@ -4,6 +4,7 @@
 * [그림 크기 설정](#그림-크기-설정)
 * [부그림 삽입](#부그림-삽입)
 * [log 척도 설정](#log-척도-설정)
+* [극좌표 설정](#극좌표-설정)
 
 ## 여러개의 그림 그리기
 
@@ -265,3 +266,21 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-13.png)
+
+##극좌표 설정
+
+`plt.axes(polar = True)`를 사용하여 극좌표로 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+plt.axes(polar = True) # 극좌표 설정
+
+x = np.linspace(0, 4*np.pi, 100)
+plt.plot(x, x)
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-14.png)
