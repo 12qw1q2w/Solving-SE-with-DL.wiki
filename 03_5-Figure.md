@@ -1,4 +1,5 @@
 * [여러개의 그림 그리기](#여러개의-그림-그리기)
+* [두 축의 scale을 동일하게 설정](#두-축의-scale을-동일하게-설정)
 
 ## 여러개의 그림 그리기
 
@@ -139,3 +140,23 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-06.png)
+
+## 두 축의 scale을 동일하게 설정
+
+아래와 같이 두 축의 scale을 동일하게 설정할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+plt.plot(x, x**2)
+plt.axis('scaled') # 두 축의 scale을 동일하게 설정
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-07.png)
+
+`plt.axis('scaled')` 부분을 지우면 아래와 같이 두 축의 scale이 동일하지 않게 그려진다.
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-08.png)
