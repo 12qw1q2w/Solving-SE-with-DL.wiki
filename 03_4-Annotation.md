@@ -259,7 +259,7 @@ plt.show()
 
 ## 범례 추가
 
-아래와 같이 범례를 추가할 수 있다.
+`pyplot.legend` 함수를 사용해서 아래와 같이 범례를 추가할 수 있다.
 
 ```python
 import numpy as np
@@ -275,3 +275,24 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-12.png)
+
+`loc` 인수로 범례의 위치를 설정할 수 있다. 사용가능한 값은  
+`'upper left'`, `'upper center'`, `'upper right'`,  
+`'center left'`, `'center'`, `'upper right'`,  
+`'lower left'`, `'lower center'`, `'lower right'`  
+이다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 2 * np.pi, 100)
+
+plt.plot(x, np.sin(x), label='sin(x)')
+plt.plot(x, np.cos(x), label='cos(x)')
+
+plt.legend(loc = 'left')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-13.png)
