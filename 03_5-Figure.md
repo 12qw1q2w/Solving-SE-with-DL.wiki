@@ -1,0 +1,24 @@
+* [여러개의 그림 그리기](#다중-그래프)
+
+## 여러개의 그림 그리기
+
+`pyplot.subpot2grid` 함수를 이용해서 여러개의 그림을 그릴 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 2*np.pi, 100)
+
+grid_size = [2, 1] # 화면을 2행 1열로 나눈다.
+
+plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치에 그림 생성
+plt.plot(x, np.sin(x))
+
+plt.subplot2grid(grid_size, (1, 0)) # (1, 0) 위치에 그림 생성
+plt.plot(x, np.cos(x))
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-01.png)
