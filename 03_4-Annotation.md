@@ -371,7 +371,7 @@ import matplotlib.patches as patches
 points = [[0, 0], [2, 1], [1, 2]] # 꼭지점
 
 shape = patches.Polygon(points, color='black') # 다각형 정의
-plt.gca().add_patch(shape)      # 다각형 추가
+plt.gca().add_patch(shape)                     # 다각형 추가
 
 plt.grid(ls = 'dotted') # 격자 추가
 plt.axis('scaled')      # Uniform scale
