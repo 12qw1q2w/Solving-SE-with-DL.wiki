@@ -246,3 +246,22 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-12.png)
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(1, 10, 100)
+
+plt.plot(x, x, label='x')
+plt.plot(x, x**2, label='x^2')
+plt.plot(x, x**3, label='x^3')
+plt.plot(x, x**4, label='x^4')
+
+plt.xscale('log') # x축을 log 척도로 설정
+plt.yscale('log') # y축을 log 척도로 설정
+plt.legend()      # 범례 생성
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-13.png)
