@@ -120,3 +120,37 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-06.png)
+
+`bbox` 인수의 `'alpha'` 값을 이용해서 아래와 같이 텍스트 상자의 투명도를 설정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.text(0.0, 0.5, 'text', bbox={
+    'alpha': 0.0
+    })
+
+plt.text(0.2, 0.5, 'text', bbox={
+    'alpha': 0.2
+    })
+
+plt.text(0.4, 0.5, 'text', bbox={
+    'alpha': 0.4
+    })
+
+plt.text(0.6, 0.5, 'text', bbox={
+    'alpha': 0.6
+    })
+
+plt.text(0.8, 0.5, 'text', bbox={
+    'alpha': 0.8
+    })
+
+plt.text(1.0, 0.5, 'text', bbox={
+    'alpha': 1.0
+    })
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-07.png)
