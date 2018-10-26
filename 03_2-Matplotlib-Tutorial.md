@@ -9,6 +9,7 @@
 * [선 굵기 설정](#선-굵기-설정)
 * [채우기 패턴 설정](#채우기-패턴-설정)
 * [점 스타일 설정](#점-스타일-설정)
+* [점 크기 설정](#점-크기-설정)
 
 ## 함수의 그래프 그리기
 
@@ -357,3 +358,21 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-19.png)
+
+## 점 크기 설정
+
+아래와 같이 `s` 인수로 점 크기를 설정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.scatter(-2, 0, color='black', s=0.01)
+plt.scatter(-1, 0, color='black', s=0.1)
+plt.scatter(0, 0, color='black', s=1)
+plt.scatter(1, 0, color='black', s=10)
+plt.scatter(2, 0, color='black', s=100)
+plt.scatter(3, 0, color='black', s=1000)
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-20.png)
