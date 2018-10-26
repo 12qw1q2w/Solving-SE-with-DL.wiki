@@ -341,3 +341,19 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-18.png)
+
+sample의 수가 너무 많을 때 `markevery` 인수를 사용하여 제어할 수 있다. 예를 들어 `markevery=10`이면 10개의 sample마다 점을 표시한다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 2*np.pi, 100)
+y = np.sin(x)
+
+plt.plot(x, y, color='black', marker='o')
+plt.plot(x, y - 1, color='black', marker='o', markevery=10)
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-19.png)
