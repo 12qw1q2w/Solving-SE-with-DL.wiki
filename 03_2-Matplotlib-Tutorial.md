@@ -1,0 +1,31 @@
+대부분의 스크립트에서 numpy 모듈을 사용하므로 numpy가 사전에 설치되어 있어야 한다.
+
+* [함수의 그래프 그리기]()
+
+## 함수의 그래프 그리기
+
+구간 ![](http://latex.codecogs.com/png.latex?%5B-2%2C2%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3Dx%5E2)의 그래프를 그리기 위해서는 아래 스크립트를 입력하고 저장 후 실행하면 된다. sample의 갯수는 100개로 하였다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-2, 2, 100)
+plt.plot(x, x**2)
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-01.png)
+
+구간 ![](http://latex.codecogs.com/png.latex?%5B0%2C2%5Cpi%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3D%5Csin%20x)의 그래프를 그리기 위해서는 아래 스크립트를 입력하고 저장 후 실행하면 된다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 2*np.pi, 100)
+plt.plot(x, np.sin(x))
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-02.png)
