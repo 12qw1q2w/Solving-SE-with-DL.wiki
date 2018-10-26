@@ -30,3 +30,25 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-02.png)
+
+## 도함수의 그래프 그리기
+
+함수 ![](http://latex.codecogs.com/png.latex?y%3De%5E%7B-x%5E2%7D)와 그 도함수의 그래프를 그리려면 아래 스크립트를 입력하고 저장 후 실행하면 된다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+def plt_slope(x, y):
+    xs = x[1:] - x[:-1]
+    ys = y[1:] - y[:-1]
+    plt.plot(x[1:], ys / xs)
+
+x = np.linspace(-3, 3, 100)
+y = np.exp(-x**2)
+plt.plot(x, y)
+plt_slope(x, y)
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-03.png)
