@@ -207,9 +207,10 @@ plt.show()
 `edgecolor` 인수로 점의 가장자리 색상을 지정할 수 있다.
 
 ```python
+import numpy as np
 import matplotlib.pyplot as plt
 
-plt.scatter(0, 0, color=(1, 1, 1), edgecolor=(0, 0, 0))
+plt.scatter(np.random.rand(100), np.random.rand(100), color=(1, 1, 1), edgecolor=(0, 0, 0))
 plt.show()
 ```
 
