@@ -333,7 +333,7 @@ plt.show()
 
 ## 도형 추가
 
-아래와 같이 도형을 추가할 수 있다.
+아래와 같이 원, 직사각형, 타원을 추가할 수 있다.
 
 ```python
 import matplotlib.pyplot as plt
@@ -361,3 +361,21 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-16.png)
+
+아래와 같이 다각형을 추가할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+points = [[0, 0], [2, 1], [1, 2]] # 꼭지점
+
+shape = patches.Polygon(points, color='black') # 다각형 정의
+plt.gca().add_patch(shape)      # 다각형 추가
+
+plt.grid(ls = 'dotted') # 격자 추가
+plt.axis('scaled')      # Uniform scale
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-17.png)
