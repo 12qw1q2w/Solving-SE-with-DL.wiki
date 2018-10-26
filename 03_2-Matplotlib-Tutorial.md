@@ -8,6 +8,7 @@
 * [선 패턴 설정](#선-패턴-설정)
 * [선 굵기 설정](#선-굵기-설정)
 * [채우기 패턴 설정](#채우기-패턴-설정)
+* [점 스타일 설정](#점-스타일-설정)
 
 ## 함수의 그래프 그리기
 
@@ -292,3 +293,34 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-16.png)
+
+## 점 스타일 설정
+
+아래와 같이 `marker` 인수로 점 스타일을 설정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.scatter(1, 4, color='black', marker='.')
+plt.scatter(2, 4, color='black', marker='x')
+plt.scatter(3, 4, color='black', marker='^')
+
+plt.scatter(1, 3, color='black', marker=0)
+plt.scatter(2, 3, color='black', marker=1)
+plt.scatter(3, 3, color='black', marker=2)
+plt.scatter(4, 3, color='black', marker=3)
+
+plt.scatter(1, 2, color='black', marker=4)
+plt.scatter(2, 2, color='black', marker=5)
+plt.scatter(3, 2, color='black', marker=6)
+plt.scatter(4, 2, color='black', marker=7)
+
+plt.scatter(1, 1, color='black', marker=8)
+plt.scatter(2, 1, color='black', marker=9)
+plt.scatter(3, 1, color='black', marker=10)
+plt.scatter(4, 1, color='black', marker=11)
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-17.png)
