@@ -6,6 +6,7 @@
 * [색상 지정하기](#색상-지정하기)
 * [막대 그래프 그리기](#막대-그래프-그리기)
 * [선 패턴 설정](#선-패턴-설정)
+* [선 굵기 설정](#선-굵기-설정)
 
 ## 함수의 그래프 그리기
 
@@ -240,7 +241,6 @@ plt.show()
 아래와 같이 `linestyle` 인수를 이용해서 선 패턴을 지정할 수 있다.
 
 ```python
-import numpy as np
 import matplotlib.pyplot as plt
 
 plt.plot([0, 1], [4, 4], color='black', linestyle='solid')
@@ -251,3 +251,17 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-14.png)
+
+아래와 같이 `linewidth` 인수를 이용해서 선 굵기를 지정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.plot([0, 1], [4, 4], color='black', linestyle='solid')
+plt.plot([0, 1], [3, 3], color='black', linestyle='dashed')
+plt.plot([0, 1], [2, 2], color='black', linestyle='dotted')
+plt.plot([0, 1], [1, 1], color='black', linestyle='dashdot')
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-15.png)
