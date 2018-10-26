@@ -302,8 +302,11 @@ plt.show()
 import matplotlib.pyplot as plt
 
 plt.scatter(1, 4, color='black', marker='.')
-plt.scatter(2, 4, color='black', marker='x')
-plt.scatter(3, 4, color='black', marker='^')
+plt.scatter(2, 4, color='black', marker='o')
+plt.scatter(3, 4, color='black', marker='+')
+plt.scatter(4, 4, color='black', marker='x')
+plt.scatter(5, 4, color='black', marker='^')
+plt.scatter(6, 4, color='black', marker='s')
 
 plt.scatter(1, 3, color='black', marker=0)
 plt.scatter(2, 3, color='black', marker=1)
