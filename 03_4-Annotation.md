@@ -105,3 +105,18 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-05.png)
+
+아래와 같이 텍스트 상자의 색상과 스타일을 설정할 수 있다.
+
+```python
+import matplotlib.pyplot as plt
+
+plt.text(0.5, 0.5, 'text', bbox={
+    'facecolor': 'white',
+    'edgecolor': 'black',
+    'boxstyle': 'round'
+    })
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-4-06.png)
