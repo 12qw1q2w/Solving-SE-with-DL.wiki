@@ -80,7 +80,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-2-05.png)
 
-아래는 구간 ![](http://latex.codecogs.com/png.latex?%5B-2%2C2%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3Dx%5E2)의 51개 sample의 점들을 그리는 스크립트이다.
+아래는 구간 ![](http://latex.codecogs.com/png.latex?%5B-2%2C2%5D)에서 ![](http://latex.codecogs.com/png.latex?y%3Dx%5E2)의 등간격 sample 50개를 그리는 스크립트이다.
 
 ```python
 import numpy as np
