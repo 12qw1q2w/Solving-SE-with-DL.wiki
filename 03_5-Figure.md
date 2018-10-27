@@ -208,10 +208,10 @@ import matplotlib.pyplot as plt
 x = np.linspace(-2, 2, 100)
 plt.plot(x, x**2)
 
-x = np.linspace(0, 2*np.pi, 100)
-
 sub_axes1 = plt.axes([0.2, 0.6, 0.25, 0.25]) # 부영역 생성
 sub_axes2 = plt.axes([0.6, 0.6, 0.25, 0.25]) # 부영역 생성
+
+x = np.linspace(0, 2*np.pi, 100)
 
 sub_axes1.plot(x, np.sin(x)) # 부그림 추가
 sub_axes2.plot(x, np.cos(x)) # 부그림 추가
