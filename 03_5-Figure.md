@@ -15,6 +15,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 grid_size = [2, 1] # 화면을 2행 1열의 격자로 나눈다.
+
 grid00 = plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치
 grid10 = plt.subplot2grid(grid_size, (1, 0)) # (1, 0) 위치
 
@@ -33,6 +34,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 grid_size = [1, 2] # 화면을 1행 2열의 격자로 나눈다.
+
 grid00 = plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치
 grid01 = plt.subplot2grid(grid_size, (0, 1)) # (0, 1) 위치
 
@@ -51,16 +53,19 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 grid_size = [2, 2] # 화면을 2행 2열의 격자로 나눈다.
+
 grid00 = plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치
 grid01 = plt.subplot2grid(grid_size, (0, 1)) # (0, 1) 위치
 grid10 = plt.subplot2grid(grid_size, (1, 0)) # (1, 0) 위치
 grid11 = plt.subplot2grid(grid_size, (1, 1)) # (1, 1) 위치
 
 x = np.linspace(-2, 2, 100)
+
 grid00.plot(x, x**2)      # (0, 0) 위치에 곡선 추가
 grid10.plot(x, 2*x)       # (1, 0) 위치에 곡선 추가
 
 x = np.linspace(0, 2*np.pi, 100)
+
 grid01.plot(x, np.sin(x)) # (0, 1) 위치에 곡선 추가
 grid11.plot(x, np.cos(x)) # (1, 1) 위치에 곡선 추가
 
@@ -74,15 +79,18 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 grid_size = [2, 2] # 화면을 2행 2열의 격자로 나눈다.
+
 grid00 = plt.subplot2grid(grid_size, (0, 0))              # (0, 0) 위치
 grid10 = plt.subplot2grid(grid_size, (1, 0))              # (1, 0) 위치
 grid01 = plt.subplot2grid(grid_size, (0, 1), rowspan = 2) # (0, 1) 위치, 2개 행으로 넓힘
 
 x = np.linspace(0, 2*np.pi, 100)
+
 grid00.plot(x, np.sin(x)) # (0, 0) 위치에 곡선 추가
 grid10.plot(x, np.cos(x)) # (1, 0) 위치에 곡선 추가
 
 x = np.linspace(-np.pi/3, np.pi/3, 100)
+
 grid01.plot(x, np.tan(x)) # (0, 1) 위치에 곡선 추가
 
 plt.show()
