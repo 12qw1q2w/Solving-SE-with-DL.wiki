@@ -8,7 +8,7 @@
 
 ## 여러개의 그림 그리기
 
-`pyplot.subpot2grid` 함수를 이용해서 여러개의 그림을 그릴 수 있다.
+`pyplot.subpot2grid` 함수를 이용해서 화면을 분할할 수 있다.
 
 ```python
 import numpy as np
