@@ -104,8 +104,8 @@ import matplotlib.pyplot as plt
 
 grid_size = [2, 2] # 화면을 2행 2열의 격자로 나눈다.
 
-grid00 = plt.subplot2grid(grid_size, (0, 0)) # (0, 0) 위치
-grid01 = plt.subplot2grid(grid_size, (0, 1)) # (0, 1) 위치
+grid00 = plt.subplot2grid(grid_size, (0, 0))              # (0, 0) 위치
+grid01 = plt.subplot2grid(grid_size, (0, 1))              # (0, 1) 위치
 grid10 = plt.subplot2grid(grid_size, (1, 0), colspan = 2) # (1, 0) 위치, 2개 열로 넓힘
 
 x = np.linspace(-2, 2, 100)
@@ -126,8 +126,8 @@ import matplotlib.pyplot as plt
 grid_size = [3, 3] # 화면을 3행 3열의 격자로 나눈다.
 
 grid00 = plt.subplot2grid(grid_size, (0, 0), rowspan = 2, colspan = 2) # (0, 0) 위치, 2행 2열로 넓힘
-grid02 = plt.subplot2grid(grid_size, (0, 2), rowspan = 2) # (0, 2) 위치, 2행으로 넓힘
-grid20 = plt.subplot2grid(grid_size, (2, 0), colspan = 3) # (2, 0) 위치, 그림을 3열로 넓힘
+grid02 = plt.subplot2grid(grid_size, (0, 2), rowspan = 2)              # (0, 2) 위치, 2행으로 넓힘
+grid20 = plt.subplot2grid(grid_size, (2, 0), colspan = 3)              # (2, 0) 위치, 그림을 3열로 넓힘
 
 x = np.linspace(-2, 2, 100)
 
