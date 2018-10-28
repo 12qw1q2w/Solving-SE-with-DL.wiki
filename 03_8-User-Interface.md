@@ -35,7 +35,7 @@ slider_n3 = Slider(ax_n3, 'n3', 0.1, 20, valinit = n3_init)
 
 # 곡선 렌더링
 r = shape(phi, 1, 1, m_init, n1_init, n2_init, n3_init)
-lines, = ax.plot(phi, r, lw = 3.)
+lines, = ax.plot(phi, r)
 
 # 슬라이더 수정 시 수행할 일 지정
 def update(val):
