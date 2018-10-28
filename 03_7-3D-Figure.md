@@ -17,7 +17,7 @@ axis.set_ylabel('y') # y축 이름 추가
 axis.set_zlabel('z') # z축 이름 추가
 
 t = np.linspace(0, 8*np.pi, 200)
-axis.plot(t, np.cos(t), np.sin(t)) # 3차원 곡선 생성
+axis.plot(t, np.cos(t), np.sin(t), linewidth=0.5, color='black') # 3차원 곡선 생성
 
 plt.show()
 ```
