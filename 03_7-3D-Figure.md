@@ -9,8 +9,8 @@
 
 ```python
 import numpy as np
-import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.pyplot as plt
 
 fig = plt.figure(figsize=(6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
 axis = fig.gca(projection = '3d')    # 3차원 좌표계로 설정
@@ -33,8 +33,8 @@ plt.show()
 
 ```python
 import numpy as np
-import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.pyplot as plt
 import matplotlib.cm as cm
 
 fig = plt.figure()
