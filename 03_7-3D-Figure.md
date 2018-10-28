@@ -1,0 +1,25 @@
+* [3차원 곡선 그리기](#3차원-곡선-그리기)
+
+## 3차원 곡선 그리기
+
+`mpl_toolkits.mplot3d.Axes3D`모듈을 불러들여서 아래와 같이 3차원 곡선을 그릴 수 있다. 여기서는 곡선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cvec%20r%5Cleft%28t%5Cright%29%3D%28t%2C%5Ccos%20t%2C%5Csin%20t%29)을 그렸다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+
+fig = plt.figure(figsize=(6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')    # 3차원 좌표계로 설정
+
+axis.set_xlabel('x') # x축 이름 추가
+axis.set_ylabel('y') # y축 이름 추가
+axis.set_zlabel('z') # z축 이름 추가
+
+t = np.linspace(0, 8*np.pi, 200)
+axis.plot(t, np.cos(t), np.sin(t)) # 3차원 곡선 생성
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-01.png)
