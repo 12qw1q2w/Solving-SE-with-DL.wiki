@@ -166,7 +166,7 @@ plt.show()
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-06.png)
 
-아래는 도넛 모양의 매개곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20x%3D%28R&plus;r%5Csin%5Ctheta%29%5Ccos%5Cphi%20%2C%5Cquad%20y%3D%28R&plus;r%5Csin%5Ctheta%29%5Csin%5Cphi%20%2C%5Cquad%20z%3D%5Ccos%5Ctheta)을 그린 것이다.
+아래는 도넛 모양의 매개곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20x%3D%28R&plus;r%5Csin%5Ctheta%29%5Ccos%5Cphi%20%2C%5Cquad%20y%3D%28R&plus;r%5Csin%5Ctheta%29%5Csin%5Cphi%20%2C%5Cquad%20z%3Dr%5Ccos%5Ctheta)을 그린 것이다.
 
 ```python
 import numpy as np
