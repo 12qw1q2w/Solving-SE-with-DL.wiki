@@ -1,8 +1,11 @@
+`mpl_toolkits.mplot3d.Axes3D`모듈을 불러들이면 3차원 그림을 그릴 수 있다.
+
 * [3차원 곡선 그리기](#3차원-곡선-그리기)
+* [3차원 곡면 그리기](#3차원-곡면-그리기)
 
 ## 3차원 곡선 그리기
 
-`mpl_toolkits.mplot3d.Axes3D`모듈을 불러들여서 아래와 같이 3차원 곡선을 그릴 수 있다. 여기서는 곡선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cvec%20r%5Cleft%28t%5Cright%29%3D%28t%2C%5Ccos%20t%2C%5Csin%20t%29)를 그렸다.
+아래와 같이 3차원 곡선을 그릴 수 있다. 여기서는 곡선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cvec%20r%5Cleft%28t%5Cright%29%3D%28t%2C%5Ccos%20t%2C%5Csin%20t%29)를 그렸다.
 
 ```python
 import numpy as np
@@ -23,3 +26,27 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-01.png)
+
+## 3차원 곡면 그리기
+
+아래와 같이 3차원 곡면을 그릴 수 있다. 여기서는 곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20z%3Dx%5E2&plus;y%5E2)를 그렸다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+fig = plt.figure()
+axis = fig.gca(projection = '3d') # 3차원 좌표계로 설정
+
+x = np.linspace(-2, 2, 100)
+y = np.linspace(-2, 2, 100)
+x, y = np.meshgrid(x, y)
+
+axis.plot_surface(x, y, x**2 + y**2, cmap = cm.gray) # 3차원 곡면 생성
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-02.png)
