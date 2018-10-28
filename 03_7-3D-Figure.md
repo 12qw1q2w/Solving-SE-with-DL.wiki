@@ -29,7 +29,7 @@ plt.show()
 
 ## 3차원 곡면 그리기
 
-아래와 같이 3차원 곡면을 그릴 수 있다. 여기서는 곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B90%7D%20z%3Dx%5E2&plus;y%5E2)를 그렸다.
+`plot_surface` 함수를 이용해서 3차원 곡면을 그릴 수 있다. 여기서는 곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B90%7D%20z%3Dx%5E2&plus;y%5E2)를 그렸다.
 
 ```python
 import numpy as np
@@ -78,3 +78,90 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-03.png)
+
+표면의 검은 곡선을 제거하려면 `antialiased=False`를 입력하면 된다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 구면좌표 생성
+theta = np.linspace(0, np.pi, 100)
+phi = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(theta, phi)
+
+# 구면좌표를 직교좌표로 변환
+x = np.sin(theta)*np.cos(phi)
+y = np.sin(theta)*np.sin(phi)
+z = np.cos(theta)
+
+# 3차원 곡면 생성, 표면의 곡선 제거
+axis.plot_surface(x, y, z, cmap=cm.gray, antialiased=False)
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-04.png)
+
+`color` 인수를 입력하면 한가지 색으로 채색할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 구면좌표 생성
+theta = np.linspace(0, np.pi, 100)
+phi = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(theta, phi)
+
+# 구면좌표를 직교좌표로 변환
+x = np.sin(theta)*np.cos(phi)
+y = np.sin(theta)*np.sin(phi)
+z = np.cos(theta)
+
+# 3차원 곡면 생성, 표면의 곡선 제거, 하늘색으로 채색
+axis.plot_surface(x, y, z, antialiased=False, color=(0.5, 0.5, 1))
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-05.png)
+
+아래와 같이 면을 제거하고 표면의 곡선만 남은 철사구조를 그릴 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 구면좌표 생성
+theta = np.linspace(0, np.pi, 100)
+phi = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(theta, phi)
+
+# 구면좌표를 직교좌표로 변환
+x = np.sin(theta)*np.cos(phi)
+y = np.sin(theta)*np.sin(phi)
+z = np.cos(theta)
+
+# 3차원 철사구조 생성
+axis.plot_wireframe(x, y, z, linewidth=0.5, color='black')
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-06.png)
