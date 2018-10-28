@@ -271,10 +271,33 @@ import matplotlib.pyplot as plt
 
 plt.axes(polar = True) # 극좌표 설정
 
-x = np.linspace(0, 4*np.pi, 100)
-plt.plot(x, x) # 첫번째 인수가 각도, 두번째 인수가 거리
+theta = np.linspace(0, 4*np.pi, 100)
+plt.plot(theta, theta) # 첫번째 인수가 각도, 두번째 인수가 거리
 
 plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-14.png)
+
+아래와 같이 극좌표 곡선을 그리는 함수를 정의해서 사용할 수 있다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+# 극좌표를 직교좌표로 변환한 후 곡선을 추가하는 함수
+def plt_plot_polar(theta, r, **args):
+    plt.plot(r*np.cos(theta), r*np.sin(theta), **args)
+
+plt.figure(figsize=(6.4, 6.4)) # 그림의 크기를 640 * 640 으로 설정
+plt.xlim(-13, 13)              # x축의 범위를 -15부터 15까지 설정
+plt.ylim(-13, 13)              # y축의 범위를 -15부터 15까지 설정
+plt.grid(ls = 'dotted')        # 점선으로 된 격자선 추가
+
+theta = np.linspace(0, 4*np.pi, 100)
+plt_plot_polar(theta, theta)   # r = theta 곡선 추가
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-5-15.png)
