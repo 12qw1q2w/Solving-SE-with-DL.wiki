@@ -2,7 +2,7 @@
 
 ## 3차원 곡선 그리기
 
-`mpl_toolkits.mplot3d.Axes3D`모듈을 불러들여서 아래와 같이 3차원 곡선을 그릴 수 있다. 여기서는 곡선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cvec%20r%5Cleft%28t%5Cright%29%3D%28t%2C%5Ccos%20t%2C%5Csin%20t%29)을 그렸다.
+`mpl_toolkits.mplot3d.Axes3D`모듈을 불러들여서 아래와 같이 3차원 곡선을 그릴 수 있다. 여기서는 곡선 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cvec%20r%5Cleft%28t%5Cright%29%3D%28t%2C%5Ccos%20t%2C%5Csin%20t%29)를 그렸다.
 
 ```python
 import numpy as np
