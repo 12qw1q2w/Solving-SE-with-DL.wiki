@@ -29,7 +29,7 @@ plt.show()
 
 ## 3차원 곡면 그리기
 
-아래와 같이 3차원 곡면을 그릴 수 있다. 여기서는 곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20z%3Dx%5E2&plus;y%5E2)를 그렸다.
+아래와 같이 3차원 곡면을 그릴 수 있다. 여기서는 곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B90%7D%20z%3Dx%5E2&plus;y%5E2)를 그렸다.
 
 ```python
 import numpy as np
