@@ -165,3 +165,66 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-06.png)
+
+아래는 도넛 모양의 매개곡면 ![](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20x%3D%28R&plus;r%5Ccos%5Cphi%29%5Ccos%5Ctheta%20%2C%5Cquad%20y%3D%28R&plus;r%5Ccos%5Cphi%29%5Csin%5Ctheta%20%2C%5Cquad%20z%3D%5Ccos%5Ctheta)을 그린 것이다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+R = 1.0
+r = 0.25
+
+angle = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(angle, angle)
+
+x = (R + r * np.sin(theta)) * np.cos(phi)
+y = (R + r * np.sin(theta)) * np.sin(phi)
+z = r * np.cos(theta)
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 3차원 철사구조 생성
+axis.plot_wireframe(x, y, z, linewidth=0.5, color='black')
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-07.png)
+
+그런데 이것은 z축의 범위가 좁아서 z축으로 잡아당긴 모양이 나타났다. 이 현상을 방지하려면 아래와 같이 축의 범위를 직접 설정하면 된다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+R = 1.0
+r = 0.25
+
+angle = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(angle, angle)
+
+x = (R + r * np.sin(theta)) * np.cos(phi)
+y = (R + r * np.sin(theta)) * np.sin(phi)
+z = r * np.cos(theta)
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 축의 범위 설정
+axis.set_xlim3d(-1, 1)
+axis.set_ylim3d(-1, 1)
+axis.set_zlim3d(-1, 1)
+
+# 3차원 철사구조 생성
+axis.plot_wireframe(x, y, z, linewidth=0.5, color='black')
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-08.png)
