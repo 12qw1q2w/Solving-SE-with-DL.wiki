@@ -290,8 +290,8 @@ def plt_plot_polar(theta, r, **args):
     plt.plot(r*np.cos(theta), r*np.sin(theta), **args)
 
 plt.figure(figsize=(6.4, 6.4)) # 그림의 크기를 640 * 640 으로 설정
-plt.xlim(-13, 13)              # x축의 범위를 -15부터 15까지 설정
-plt.ylim(-13, 13)              # y축의 범위를 -15부터 15까지 설정
+plt.xlim(-13, 13)              # x축의 범위를 -13부터 13까지 설정
+plt.ylim(-13, 13)              # y축의 범위를 -13부터 13까지 설정
 plt.grid(ls = 'dotted')        # 점선으로 된 격자선 추가
 
 theta = np.linspace(0, 4*np.pi, 100)
