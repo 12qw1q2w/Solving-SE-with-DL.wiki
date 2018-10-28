@@ -50,3 +50,31 @@ plt.show()
 ```
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-02.png)
+
+아래는 반지름이 1인 구를 그린 것이다.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.cm as cm
+
+fig = plt.figure(figsize = (6.4, 6.4)) # 그림의 크기를 640 * 640으로 설정
+axis = fig.gca(projection = '3d')      # 3차원 좌표계로 설정
+
+# 구면좌표 생성
+theta = np.linspace(0, np.pi, 100)
+phi = np.linspace(0, 2*np.pi, 100)
+theta, phi = np.meshgrid(theta, phi)
+
+# 구면좌표를 직교좌표로 변환
+x = np.sin(theta)*np.cos(phi)
+y = np.sin(theta)*np.sin(phi)
+z = np.cos(theta)
+
+axis.plot_surface(x, y, z, cmap = cm.gray) # 3차원 곡면 생성
+
+plt.show()
+```
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/03-7-03.png)
