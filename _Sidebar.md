@@ -28,7 +28,7 @@
   * [05_2 Summation](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05_2-Summation)  
   * [05_3 Derivative](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05_3-Derivative)  
   * [05_4 Integral](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/05_4-Integral)  
-* [06 TensorFlow, Jupyter Notebook](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/06-TensorFlow,-Jupyter-Notebook)  
+* [06 TensorFlow](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/06-TensorFlow)  
   * [06_1 Install TensorFlow](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/06_1-Install-TensorFlow)  
   * [06_2 TensorFlow의 기본적인 operations](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/06_2-TensorFlow의-기본적인-operations)  
   * [06_3 Linear Regression](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/06_3-Linear-Regression)  
