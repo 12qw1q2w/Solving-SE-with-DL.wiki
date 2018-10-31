@@ -1,4 +1,4 @@
-* [00 Front Page](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/00-Home)  
+* [Home](https://github.com/12qw1q2w/Solving-SE-with-DL/wiki/Home)  
 * [00 Solving the Schrödinger equation with deep learning](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/00-Solving-the-Schr%C3%B6dinger-equation-with-deep-learning)  
 * [01 Python](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01-Python)  
   * [01_1 Install Python](https://github.com/12qw1q2w/Solving-SE-with-ML/wiki/01_1-Install-Python)  
