@@ -26,3 +26,11 @@
 그러면 웹브라우저가 열리면서 주피터 노트북이 실행된다.
 
 ![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/jupyter_notebook_04.png)
+
+오른쪽의 [New] -> [Python 3] 메뉴를 눌러 새 파이썬 프로젝트를 생성할 수 있다.
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/jupyter_notebook_05.png)
+
+새 프로젝트를 생선한 뒤 파이썬 코드를 넣고 `Shift`+`Enter`를 치면 코드 조각의 실행 결과를 확인할 수 있다.
+
+![](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/jupyter_notebook_06.png)
