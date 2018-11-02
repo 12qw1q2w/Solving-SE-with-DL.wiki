@@ -88,7 +88,7 @@ plt.ylabel('wave function')                     # 두번째 그림 세로축 이
 axis01 = plt.subplot2grid(grid_size, (0, 1))    # (0, 1) 위치
 plt.title('Energy')                             # 두번째 그림 제목
 plt.xlabel('steps')                             # 두번째 그림 가로축 이름
-plt.ylabel('energy')                            # 두번째 그림 가로축 이름
+plt.ylabel('energy')                            # 두번째 그림 세로축 이름
 
 # 이미 알고 있는 파동함수, 검은색 선
 axis00.plot(x, np.sqrt(2)*np.sin(np.pi*x),
