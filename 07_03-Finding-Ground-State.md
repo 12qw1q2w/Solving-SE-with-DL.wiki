@@ -7,11 +7,11 @@ import numpy as np
 import tensorflow as tf
 import matplotlib.pyplot as plt
 
-steps = 10000
+steps = 2000
 N = 128 # The number of the samples.
 
-# summation(n0, N, f) = f(n0) + f(n0+1) + ... + f(N)
-summation = lambda n0, N, f: sum([f(n) for n in range(n0, N+1)])
+# summation(f, n0, N) = f(n0) + f(n0+1) + ... + f(N)
+summation = lambda f, n0, N: sum([f(n) for n in range(n0, N+1)])
 
 '''
 derivative(f, x):
@@ -38,7 +38,7 @@ integral(y, x):
 def integral(y, x):
     n = len(x) - 1
     dx = (x[-1] - x[0]) / n
-    return ((y[0] - y[-1]) / 2 + summation(1, n, lambda i: y[i])) * dx
+    return ((y[0] - y[-1]) / 2 + summation(lambda i: y[i], 1, n)) * dx
 
 '''
 energy(V, psi, x):
@@ -52,12 +52,12 @@ def energy(V, psi, x):
     psi = [psi[i] for i in range(len(x))]
     psi1 = derivative(psi, x)
     psi2 = derivative(psi1, x)
-    return integral(psi*(- psi2*psi/2+V*psi), x)
+    return integral(psi*(-psi2/2 + V*psi), x)
 
 x = np.linspace(0, 1, N+1)                  # The array of the variables.
 V = (lambda x: np.zeros_like(x))(x)         # The array of the potential funcion.
-psi = tf.Variable(np.random.rand(len(x)))   # The initial wave function: random numbers on [0, 1]
-#psi = tf.Variable(np.ones(len(x)))
+#psi = tf.Variable(np.random.rand(len(x)))   # The initial wave function: random numbers on [0, 1]
+psi = tf.Variable(np.ones(len(x)))
 Energy = energy(V, psi, x)                  # The energy.
 
 optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.004)  # The optimizer
@@ -70,12 +70,6 @@ sess = tf.Session()
 sess.run(tf.global_variables_initializer())
 
 energys = np.zeros(steps+1)
-
-for step in range(steps+1):
-    sess.run([bc0, bc1, norm, train])
-    energys[step] = sess.run(Energy)
-    if step % 10 == 0:
-        print(step, sess.run(Energy))
 
 fig = plt.figure(figsize=(12.8, 6.4))           # 그림 크기 설정
 grid_size = [1, 2]                              # 화면을 1행 2열의 격자로 나눈다.
@@ -90,23 +84,18 @@ plt.title('Energy')                             # 두번째 그림 제목
 plt.xlabel('steps')                             # 두번째 그림 가로축 이름
 plt.ylabel('energy')                            # 두번째 그림 세로축 이름
 
+for step in range(steps+1):
+    sess.run([bc0, bc1, norm, train])
+    energys[step] = sess.run(Energy)
+    if step % 10 == 0:
+        print(step, sess.run(Energy))
+
 # 이미 알고 있는 파동함수, 검은색 선
-axis00.plot(x, np.sqrt(2)*np.sin(np.pi*x),
-            color='k',
-            linewidth=0.5,
-            label = 'True wave function'
-            )
+axis00.plot(x, np.sqrt(2)*np.sin(np.pi*x), color='k', linewidth=0.5, label='True wave function')
 
 # 프로그램이 구한 파동함수, 빨간색 점
-axis00.plot(x, sess.run(psi),
-               color='r',
-               lw=0.5,
-               label = 'The wave function found by the program'
-            )
-axis00.scatter(x, sess.run(psi),
-               color='r',
-               s=1
-               )
+axis00.plot(x, sess.run(psi), color='r', lw=0.5, label='The wave function found by the program')
+axis00.scatter(x, sess.run(psi), color='r', s=1)
 
 # 이미 알고 있는 에너지, 검은색 선
 axis01.plot([0, steps], [np.pi**2/2, np.pi**2/2], lw=0.5, color='k', label = 'True energy')
@@ -114,24 +103,17 @@ axis01.text(steps, np.pi**2/2, f'{np.pi**2/2}', ha='center', va='top')
 
 # 프로그램이 구한 에너지, 빨간색 점
 axis01.scatter(range(steps+1), energys, s=1, color='r', label = 'The energy found by the program')
-axis01.annotate(
-    f'{energys[-1]}',
-    xytext = (steps, energys[-1]+(energys[0]-energys[-1])/10),
-    xy = (steps, energys[-1]),
-    color='r',
-    ha = 'center',
-    arrowprops={'facecolor':'w', 'edgecolor':'r'}
-    )
+axis01.annotate(f'{energys[-1]}', xytext = (steps, energys[-1]+(energys[0]-energys[-1])/10),
+xy = (steps, energys[-1]), color='r', ha = 'center', arrowprops={'facecolor':'w', 'edgecolor':'r'})
 
 axis00.legend(loc='lower center')   # 첫번째 그림 범례
 axis01.legend(loc='upper right')    # 두번째 그림 범례
 
-plt.show()
-```
+plt.show()```
 
 training을 10000번 하고 나면 아래와 같이 두 개의 그래프가 출력된다. 첫번째 그래프는 이미 알고 있는 파동함수(검은색)와 프로그램으로 구한 파동함수(빨간색)이고, 두번째 그래프는 이미 알고 있는 에너지(검은색 선)와 프로그램으로 구한 에너지이다.
 
-[07-3-1.png](https://raw.githubusercontent.com/12qw1q2w/Solving-SE-with-DL/image/07-3-1.png)  
+[07-3-1.png](https://raw.githubusercontent.com/12qw1q2w/Solving-SE-with-DL/image/07-03-1.png)  
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-3-1.png)
 
 파동함수의 전체적인 모양은 비슷하지만 정확히 일치하지 않는다. 그리고 에너지의 값도 이론적인 예측보다 약간 큰 값이 계산되었는데, 이것은 파동함수의 불일치에서 기인한 것이다.
