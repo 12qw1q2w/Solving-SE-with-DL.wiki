@@ -1,0 +1,1 @@
+[Machine Learning for Quantum Mechanics in a Nutshell](https://github.com/12qw1q2w/Solving-SE-with-DL/blob/image/Machine%20Learning%20for%20Quantum%20Mechanics%20in%20a%20Nutshell.pdf)
