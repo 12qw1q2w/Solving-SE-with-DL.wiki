@@ -112,11 +112,11 @@ axis01.legend(loc='upper right')    # 두번째 그림 범례
 plt.show()
 ```
 
-training을 10000번 하고 나면 아래와 같이 두 개의 그래프가 출력된다. 첫번째 그래프는 이미 알고 있는 파동함수(검은색)와 프로그램으로 구한 파동함수(빨간색)이고, 두번째 그래프는 이미 알고 있는 에너지(검은색 선)와 프로그램으로 구한 에너지이다.
+training을 2000번 하고 나면 아래와 같이 두 개의 그래프가 출력된다. 첫번째 그래프는 이미 알고 있는 파동함수(검은색)와 프로그램으로 구한 파동함수(빨간색)이고, 두번째 그래프는 이미 알고 있는 에너지(검은색 선)와 프로그램으로 구한 에너지이다.
 
-[07-3-1.png](https://raw.githubusercontent.com/12qw1q2w/Solving-SE-with-DL/image/07-03-1.png)  
+[07-03-1.png](https://raw.githubusercontent.com/12qw1q2w/Solving-SE-with-DL/image/07-03-1.png)  
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-03-1.png)
 
-파동함수의 전체적인 모양은 비슷하지만 정확히 일치하지 않는다. 그리고 에너지의 값도 이론적인 예측보다 약간 큰 값이 계산되었는데, 이것은 파동함수의 불일치에서 기인한 것이다.
+파동함수는 거의 정확하게 일치하였다. 그러나 에너지의 값이 이론적인 예측보다 약간 작은 값이 계산되었는데, 이것은 파동함수가 매끄럽지 않고 약간 울퉁불퉁한 것이 원인으로 추정된다.
 
 **오차를 줄일 수 있는 아이디어가 있다면 [Issue](https://github.com/12qw1q2w/Solving-SE-with-ML/issues/3)에 알려주시기 바랍니다.**
