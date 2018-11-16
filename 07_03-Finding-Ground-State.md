@@ -117,7 +117,7 @@ axis01.legend(loc='upper right')    # 두번째 그림 범례
 plt.show()
 ```
 
-training을 2000번 하고 나면 아래와 같이 두 개의 그래프가 출력된다. 첫번째 그래프는 이미 알고 있는 파동함수(검은색)와 프로그램으로 구한 파동함수(빨간색)이고, 두번째 그래프는 이미 알고 있는 에너지(검은색 선)와 프로그램으로 구한 에너지이다.
+training을 10000번 하고 나면 아래와 같이 두 개의 그래프가 출력된다. 첫번째 그래프는 이미 알고 있는 파동함수(검은색)와 프로그램으로 구한 파동함수(빨간색)이고, 두번째 그래프는 이미 알고 있는 에너지(검은색 선)와 프로그램으로 구한 에너지이다.
 
 [07-03-1.png](https://raw.githubusercontent.com/12qw1q2w/Solving-SE-with-DL/image/07-03-1.png)  
 ![](https://github.com/12qw1q2w/Solving-SE-with-ML/blob/image/07-03-1.png)
